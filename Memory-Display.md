@@ -28,7 +28,7 @@ where _from_ and _to_ are valid 16-bit hexadecimal addresses. If no address is p
 
 wAx will display memory in binary bytes, one byte per line, as 0 and 1. The 1s are displayed in reverse text, so you can easily see character data or binary patterns. If no _to_ is provided, 16 lines will be displayed. You can display more by pressing RETURN.
 
-If you hold down SHIFT while the binary dump is listing, the binary display will continue to run until you release SHIFT (or disengage SHIFT LOCK).
+If you hold down SHIFT while the binary display is listing, the binary display will continue to run until you release SHIFT (or disengage SHIFT LOCK).
 
 The list will immediately stop if you press the STOP key.
 
