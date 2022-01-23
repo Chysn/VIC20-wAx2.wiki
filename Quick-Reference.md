@@ -17,8 +17,8 @@
 
 ```wax
 .* addr ; Set Command Pointer
-.@     ; Show symbol table
-.@-    ; Clear symbol table
+.@      ; Show symbol table
+.@-     ; Clear symbol table
 ```
 
 ### Memory Dump
@@ -39,7 +39,7 @@
 
 ```wax
 .G addr ; Left-arrow
-.G     ; Continue after BRK
+.G      ; Continue after BRK
 ```
 
 ### Breakpoint Management
