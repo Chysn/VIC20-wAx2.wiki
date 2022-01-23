@@ -18,7 +18,7 @@
 * [Register Editor](https://github.com/Chysn/VIC20-wax2/wiki/Register-Editor)
 * [Go](https://github.com/Chysn/VIC20-wax2/wiki/Go)
 * [Breakpoint Manager](https://github.com/Chysn/VIC20-wax2/wiki/Breakpoint-Manager)
-* [Memory Save and Load](https://github.com/Chysn/VIC20-wax2/wiki/Memory-Save-and-Load)
+* [Disk/Tape/SD Storage](https://github.com/Chysn/VIC20-wAx2/wiki/Disk-Tape-SD-Storage)
 * [Transfer](https://github.com/Chysn/VIC20-wax2/wiki/Transfer-and-Fill)
     * [Pattern Fill](https://github.com/Chysn/VIC20-wax2/wiki/Transfer-and-Fill#pattern-fill)
 * [Search](https://github.com/Chysn/VIC20-wax2/wiki/Search)
