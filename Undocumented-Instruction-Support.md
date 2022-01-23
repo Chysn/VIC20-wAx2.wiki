@@ -1,10 +1,10 @@
 To view disassembly with 6502 "illegal" instructions, use
 
 ```wax
-,[addr]
+.E [from] [to]
 ```
 
-where _addr_ is a 16-bit hexadecimal address. Other than the display of undocumented instructions, the **,** tool behaves exactly like the **.** [disassembler tool](https://github.com/Chysn/wAx/wiki/6502-Disassembler).
+where _from_ and _to_ are 16-bit hexadecimal addresses. Other than the display of undocumented instructions, the **,** tool behaves exactly like the **.** [disassembler tool](https://github.com/Chysn/VIC20-wax2/wiki/6502-Disassembler).
 
 These instructions may be entered into the assembler alongside the official 6502 instructions, with no special syntax.
 
