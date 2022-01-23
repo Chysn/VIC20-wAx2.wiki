@@ -13,7 +13,7 @@ The address of a label can be assigned in two ways:
 ```wax
 .A addr @name ; or,
 .@ @name addr
-```wax
+```
 
 Labels can be used before they are assigned to an address (called a "forward reference"), like this:
 
