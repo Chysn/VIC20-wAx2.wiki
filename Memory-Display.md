@@ -1,4 +1,4 @@
-### Hex Display
+## Hex Display
 
 To see a hex display listing, enter
 
@@ -16,7 +16,7 @@ The list will immediately stop if you press the STOP key.
 
 You may cursor up to a hex display line and change one or more of the values, and press RETURN. wAx will enter the memory editor after this.
 
-### Text Display
+## Text Display
 
 To see a text display listing with 12 bytes per line, enter
 
@@ -32,7 +32,7 @@ The list will immediately stop if you press the STOP key.
 
 You may cursor up to a text display line and change one or more of the characters, and press RETURN. wAx will enter the memory editor after this.
 
-### Binary Display
+## Binary Display
 
 To see a binary display listing with one byte per line, enter
 
