@@ -41,6 +41,16 @@ wAx supports both explicit and implicit syntax for accumulator mode instructions
 .A 1802 ROR    ; PICK!
 ```
 
+## Arithmetic
+
+wAx allows you to apply simple arithmetic to address operands by placing + or - after the operand. The range is a hexadecimal value between -F and +F. For example:
+
+```wax
+.A 1800 STA @P+1
+.A 1800 STA $9000+F
+.A 1800 LDA ($FF-5),Y
+```
+
 ## Entering Data
 
 For additional details, see [Memory Editor](https://github.com/Chysn/VIC20-wAx2/wiki/Memory-Editor).
@@ -71,7 +81,7 @@ You may enter one binary byte (eight bits) using a percent sign:
 .A 1800 %00110001
 ```
 
-## The Persistent Counter
+## The Command Pointer
 
 wAx keeps track of the address _after_ the last-assembled instruction. This address can be inserted into your code with the asterisk (*). This is especially useful when using BASIC programs for assembly. So instead of writing this:
 
