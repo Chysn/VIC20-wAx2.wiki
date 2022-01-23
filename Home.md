@@ -9,6 +9,10 @@
     * [Arithmetic](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#arithmetic)
     * [Entering Data](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#entering-data)
     * [Advanced Assembler Topics](https://github.com/Chysn/VIC20-wAx2/wiki/6502-Assembler#advanced-assembler-topics)
+        * [Labels](https://github.com/Chysn/VIC20-wax2/wiki/Labels)
+        * [Symbol Table Manager](https://github.com/Chysn/VIC20-wax2/wiki/Symbol-Table-Manager)
+        * [Multi-Pass Assembly](https://github.com/Chysn/VIC20-wax2/wiki/Multi-Pass-Assembly)
+        * [Undocumented Instruction Support](https://github.com/Chysn/VIC20-wax2/wiki/Undocumented-Instruction-Support)
 * [The Command Pointer](https://github.com/Chysn/VIC20-wAx2/wiki/The-Command-Pointer)
 * [BASIC Variable Interpolation](https://github.com/Chysn/VIC20-wAx2/wiki/BASIC-Variable-Interpolation)
 * [Memory Display](https://github.com/Chysn/VIC20-wax2/wiki/Memory-Display)
@@ -26,6 +30,7 @@
 * [Assertion Tester](https://github.com/Chysn/VIC20-wax2/wiki/Assertion-Tester)
 * [Numeric Conversion](https://github.com/Chysn/VIC20-wax2/wiki/Numeric-Conversion)
 * [User Tool](https://github.com/Chysn/VIC20-wax2/wiki/User-Plug-In)
+* [Change BASIC Stage](https://github.com/Chysn/VIC20-wax2/wiki/Change-BASIC-Stage)
 
 ## Appendices
 
