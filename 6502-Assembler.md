@@ -8,6 +8,12 @@ where _addr_ is a valid 16-bit hexadecimal address, _mne_ is a 6502 mnemonic, an
 
 wAx will assemble the instruction at the specified address. If the instruction was entered in direct mode, wAx will provide a prompt for the next address after the instruction. You may enter another instruction, or press RETURN.
 
+Note that the comma is an alias for A:
+
+```wax
+., addr mne [operand]
+```
+
 ## Comments
 
 wAx stops parsing text after a semicolon, so everything after a semicolon is a comment.
