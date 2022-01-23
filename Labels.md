@@ -26,7 +26,7 @@ Labels can be used before they are assigned to an address (called a "forward ref
 150 .A *    etc...
 ```
 
-### High and Low Bytes
+## High and Low Bytes
 
 For instructions that require one-byte operands (immediate, zeropage, and X/Y indirect instructions), you may specify the high or low byte of a symbol's value by placing > or < immediately before its label:
 
@@ -49,18 +49,18 @@ For instructions that require one-byte operands (immediate, zeropage, and X/Y in
 
 _A label may be placed alone on a line, or with an instruction (or data) immediately after it on the same line._
 
-### Redefinition
+## Redefinition
 
 wAx allows symbol redefinition without restriction. If a symbol is defined when its label is used as an operand, the operand will always be the symbol's value _at the time the label is used_. Since developers may lose track of multiple definitions, redefinition is discouraged.
 
-### Forward Reference Symbol
+## Forward Reference Symbol
 
 While symbols with other labels (@[0-9], @[A-Z], and @@) keep their values after definition, the forward reference symbol (called @&) is cleared whenever it is used as an operand, allowing it to be used as a forward reference multiple times:
 
 ```wax
 .A*    BCC @& ; BRANCH TO THE NEXT @&
 .A*    BRK
-.A* @& BEQ @&> ; BRANCH TO THE NEXT @&
+.A* @& BEQ @& ; BRANCH TO THE NEXT @&
 .A*    BRK
 .A* @& ORA $FB
 .A;    etc...
