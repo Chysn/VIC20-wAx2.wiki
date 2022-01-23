@@ -15,6 +15,7 @@
     * [BASIC Variable Interpolation](https://github.com/Chysn/VIC20-wAx2/wiki/BASIC-Variable-Interpolation)
     * [Multi-Pass Assembly](https://github.com/Chysn/VIC20-wax2/wiki/Multi-Pass-Assembly)
     * [Undocumented Instruction Support](https://github.com/Chysn/VIC20-wax2/wiki/Undocumented-Instruction-Support)
+    * [Change BASIC Stage](https://github.com/Chysn/VIC20-wax2/wiki/Change-BASIC-Stage)
 * [Memory Display](https://github.com/Chysn/VIC20-wax2/wiki/Memory-Display)
 * [Memory Editor](https://github.com/Chysn/VIC20-wax2/wiki/Memory-Editor)
 * [Register Editor](https://github.com/Chysn/VIC20-wax2/wiki/Register-Editor)
@@ -29,7 +30,6 @@
     * [Code Search](https://github.com/Chysn/VIC20-wax2/wiki/Search#code-search)
 * [Assertion Tester](https://github.com/Chysn/VIC20-wax2/wiki/Assertion-Tester)
 * [Numeric Conversion](https://github.com/Chysn/VIC20-wax2/wiki/Numeric-Conversion)
-* [Change BASIC Stage](https://github.com/Chysn/VIC20-wax2/wiki/Change-BASIC-Stage)
 * [User Tool](https://github.com/Chysn/VIC20-wax2/wiki/User-Plug-In)
 
 ## Appendices
