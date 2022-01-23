@@ -81,7 +81,7 @@ You may enter one binary byte (eight bits) using a percent sign:
 .A 1800 %00110001
 ```
 
-### Advanced Assembler Topics
+## Advanced Assembler Topics
 
 * [Labels](https://github.com/Chysn/VIC20-wax2/wiki/Labels)
 * [Symbol Table Manager](https://github.com/Chysn/VIC20-wax2/wiki/Symbol-Table-Manager)
