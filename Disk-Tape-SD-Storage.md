@@ -34,7 +34,7 @@ If the current device is a disk drive or SD card reader, you may obtain a file l
 .F
 ```
 
-Optionally, you may restrict the display to certain files by providing a partial or complete filename for search:
+You may restrict the display to certain files by providing a partial or complete filename for search:
 
 ```wax
 .F "partial filename"
