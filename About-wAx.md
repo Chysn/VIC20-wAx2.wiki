@@ -6,4 +6,4 @@ But it also has features that are unique or uncommon in native assemblers. wAx i
 
 wAx also has a user plug-in manager, with a documented API so that you can write your own plug-ins. Or, just use some of the built-in plug-ins included with the package!
 
-wAx is an open-source product, released under the M.I.T. license. It was crafted to be the finest native assembler for the VIC-20, ever. I hope you enjoy it.
+wAx is an open-source product, released under the M.I.T. license. It was crafted to be the finest native assembler for the VIC-20. I hope you enjoy it.
