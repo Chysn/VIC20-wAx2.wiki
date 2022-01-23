@@ -21,7 +21,7 @@
 .@-     ; Clear symbol table
 ```
 
-### Memory Dump
+### Memory Display
 
 ```wax
 .M [from] [to] ; Hex
@@ -50,11 +50,14 @@
 STOP/RESTORE   ; Disable BRK trapping
 ```
 
-### Memory Save/Load
+### Disk/Tape/SD Storage
 
 ```wax
 .S start end+1 ["filename"] ; Save
 .L ["filename"]             ; Load
+.F                        ; Show all files
+.F ["partial filename"]   ; Show selected files
+.A:00BA device            ; Set device number (as hex)
 ```
 
 ### Transfer and Pattern Fill
@@ -63,6 +66,11 @@ STOP/RESTORE   ; Disable BRK trapping
 .T start end target ; Copy
 .A start "pattern"  ; Pattern Fill
 .T start end *      ; ,,
+```
+
+### Compare
+```
+.T [start] [to] [target]
 ```
 
 ### Search
