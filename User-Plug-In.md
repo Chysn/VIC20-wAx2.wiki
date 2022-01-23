@@ -8,12 +8,20 @@ _parameters_ is user-defined, based on the plug-in's requirements.
 
 The vector to the plug-in is at memory locations $0005 and $0006. When wAx is initialized, this vector is pointed at the wAx installation routine (so entering ' will restart wAx).
 
-## User Plug-In Menu
+## User Plug-In Manager
 
 wAx has a selection of built-in user plug-ins. A menu may be accessed with
 
-```
+```wax
 .P
 ```
 
-You may choose which plug-in to use by cursoring up to the plug-in and pressing RETURN. Or, you may enter .P and first two letters of the plug-in name.
+You may choose which plug-in to use by cursoring up to the plug-in and pressing RETURN.
+
+You may install other plug-ins by providing the plug-in's address:
+
+```wax
+.P [addr]
+```
+
+Where _addr_ is a 16-bit hexadecimal address.
