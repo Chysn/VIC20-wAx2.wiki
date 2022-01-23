@@ -8,7 +8,7 @@
     * [Accumulator Mode Operand](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#accumulator-mode-operand)
     * [Arithmetic](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#arithmetic)
     * [Entering Data](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#entering-data)
-    * [The Persistent Counter](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#the-persistent-counter)
+    * [The Command Pointer](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#the-command-pointer)
 * Advanced Assembler Topics
     * [Labels](https://github.com/Chysn/VIC20-wax2/wiki/Labels)
     * [Symbol Table Manager](https://github.com/Chysn/VIC20-wax2/wiki/Symbol-Table-Manager)
