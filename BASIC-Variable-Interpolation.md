@@ -1,4 +1,4 @@
-BASIC variables may be inserted into any wAx command, when the name of the variable is prefixed with ` in the command, subject to the following restrictions:
+BASIC variables may be inserted into any wAx command, by prefixing the variable name with ` in the command. This feature is subject to the following restrictions:
 
 * Only single-letter variable names are supported (like V, but not V2)
 * Only floating-point numerical variables are supported (like V, but not V% or V$)
