@@ -16,6 +16,7 @@
     * [Multi-Pass Assembly](https://github.com/Chysn/VIC20-wax2/wiki/Multi-Pass-Assembly)
     * [Undocumented Instruction Support](https://github.com/Chysn/VIC20-wax2/wiki/Undocumented-Instruction-Support)
     * [Change BASIC Stage](https://github.com/Chysn/VIC20-wax2/wiki/Change-BASIC-Stage)
+    * [Advanced Assembler Topics](https://github.com/Chysn/VIC20-wAx2/wiki/6502-Assembler#advanced-assembler-topics)
 * [Memory Display](https://github.com/Chysn/VIC20-wax2/wiki/Memory-Display)
 * [Memory Editor](https://github.com/Chysn/VIC20-wax2/wiki/Memory-Editor)
 * [Register Editor](https://github.com/Chysn/VIC20-wax2/wiki/Register-Editor)
