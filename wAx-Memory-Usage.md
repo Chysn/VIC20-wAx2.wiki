@@ -6,7 +6,7 @@ $0003 and $0004 will be overwritten by most wAx operations to store *, the addre
 
 ## User Tool Vector: $0005-$0006
 
-When you use the ' tool, wAx executes the code specified by the vector $0005 and $0006. The tool can then use wAx's subroutines (or any other user-defined routines) to parse and act on parameters. The user tool is initialized when wAx is started. However, if you don't rely on the user tool, you can use these locations for your own purposes.
+When you use the U tool, wAx executes the code specified by the vector $0005 and $0006. The tool can then use wAx's subroutines (or any other user-defined routines) to parse and act on parameters. The user tool is initialized when wAx is started. However, if you don't rely on the user tool, you can use these locations for your own purposes.
 
 ## Zeropage Temporary Workspace: $00a3-$00b2
 
