@@ -10,9 +10,9 @@ On a line by itself, @ shows the symbol table. It will show you the following in
 
 * Defined labels with the label sigil (@)
 * If followed by a hexadecimal number, the symbol's address
-* If followed by a reverse-text number, it indicates that the label was used as a forward reference and is still undefined. The number indicates the number of times the label was used and, thus, how many forward references will be resolved when the symbol's address is defined.
-* The last line of the symbol table shows the current persistent counter address
-* If the Command Pointer address is followed by a reverse-text number, it indicates the number of forward references that could not be defined because the number of forward references exceeded 12. This means that your code will probably not function properly. If you're entering code in direct mode, you'll be notified of this condition immediately with a ?SYMBOL ERROR. If this condition occurs within a BASIC program, it can be addressed with a second pass (see "Multi-Pass Assembly").
+* If followed by a ? and a number, it indicates that the label was used as a forward reference and is still undefined. The number indicates the number of times the label was used and, thus, how many forward references will be resolved when the symbol's address is defined.
+* The last line of the symbol table shows the current Command Pointer address
+* If the Command Pointer address is followed by a ? and a number, it indicates the number of forward references that could not be defined because the number of forward references exceeded 12. This means that your code will probably not function properly. If you're entering code in direct mode, you'll be notified of this condition immediately with a ?SYMBOL ERROR. If this condition occurs within a BASIC program, it can be addressed with a second pass (see "Multi-Pass Assembly").
 
 ## Setting a Value
 
