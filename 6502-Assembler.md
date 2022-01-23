@@ -90,5 +90,3 @@ You may enter one binary byte (eight bits) using a percent sign:
 ### [Multi-Pass Assembly](https://github.com/Chysn/VIC20-wax2/wiki/Multi-Pass-Assembly)
 
 ### [Undocumented Instruction Support](https://github.com/Chysn/VIC20-wax2/wiki/Undocumented-Instruction-Support)
-
-### [Change BASIC Stage](https://github.com/Chysn/VIC20-wax2/wiki/Change-BASIC-Stage)
