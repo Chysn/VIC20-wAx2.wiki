@@ -1,0 +1,41 @@
+BASIC variables may be inserted into any wAx command, when the name of the variable is prefixed with ` in the command, subject to the following restrictions:
+
+* Only single-letter variable names are supported (like V, but not V2)
+* Only floating-point numerical variables are supported (like V, but not V% or V$)
+* Values less than 0 or more than 65535 will result in an ?ILLEGAL QUANTITY error
+
+Values from 0-255 are converted to one-byte hex values ($00 - $FF). Otherwise, variables are converted to 2-byte values.
+
+Here are some examples of variable interpolation, in both BASIC programs and direct mode:
+
+```wax
+Setting start-of-assembly
+10 T = 7000
+20 .A 'T LDA #$00
+30 .A *  ETC...
+```
+
+```wax
+Using as character constant
+C = ASC("!")
+.A 1800 LDY #'C
+```
+
+```wax
+Setting a vector interactively
+10 INPUT V
+20 .A 1800 STA 'V
+30 .A *    STY 'V+1
+```
+
+```wax
+Viewing a dynamic range of text
+F = 49344:T = 49536
+.I 'F 'T
+```
+
+```wax
+Setting a wAx symbol value dynamically
+A = 48192
+.@V 'A
+```
