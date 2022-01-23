@@ -1,8 +1,8 @@
 wAx's memory usage is generally unobtrusive and leaves most common storage options open to the programmer, but it is helpful for the programmer to understand wAx's memory footprint. wAx uses the following memory locations:
 
-## Persistent Counter: $0003-$0004
+## Command Pointer: $0003-$0004
 
-$0003 and $0004 will be overwritten by most wAx operations to store *, the address of the next instruction or list operation. You can safely overwrite this within machine language programs, as the persistent counter is usually set explicitly just before implicit use. Mostly, avoid writing to this area during a BASIC program doing assembly.
+$0003 and $0004 will be overwritten by most wAx operations to store *, the address of the next instruction or list operation. You can safely overwrite this within machine language programs, as the Command Pointer is usually set explicitly just before implicit use. Mostly, avoid writing to this area during a BASIC program doing assembly.
 
 ## User Tool Vector: $0005-$0006
 
@@ -10,7 +10,7 @@ When you use the ' tool, wAx executes the code specified by the vector $0005 and
 
 ## Zeropage Temporary Workspace: $00a3-$00b2
 
-wAx uses this space during the course of all operations, but restores it after the operation has completed. So you can use this space in your own programs (usually) without affecting wAx, and (usually) without wAx affecting your programs.
+wAx uses this space during the course of most operations. You can use this space in your own programs (usually) without affecting wAx, but such use may affect your ability to inspect these locations accurately.
 
 ## Temporary Buffer Workspace: $0230-$0255
 
@@ -22,4 +22,4 @@ wAx stores its breakpoint information here. You can overwrite this if you enter 
 
 ## Symbol Table: $02a2-$02ff (optional)
 
-wAx stores its symbol table (comprised of label names, label addresses, and unresolved forward reference data) here. If you do not use wAx's "somewhat symbolic" features (labels in your code, symbol table initialization with *-), then wAx will leave this range untouched.
+wAx stores its symbol table (comprised of label names, label addresses, and unresolved forward reference data) here. If you do not use wAx's "somewhat symbolic" features (labels in your code, symbol table initialization with @-), then wAx will leave this range untouched.
