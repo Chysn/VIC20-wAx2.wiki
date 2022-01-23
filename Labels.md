@@ -1,4 +1,4 @@
-wAx is a "somewhat symbolic assembler." Addresses can be represented as single-character labels prefixed with the @ sigil. _A label name may be a digit (0-9), a letter (A-Z), or an @ sign. There's also a special label, @., which is always a forward reference (see Forward Reference Label, below).
+wAx is a "somewhat symbolic assembler." Addresses can be represented as single-character labels prefixed with the @ sigil. _A label name may be a digit (0-9), a letter (A-Z), or an @ sign. There's also a special label, @&, which is always a forward reference (see Forward Reference Label, below).
 
 ```wax
 10 .A 1800 LDA #"J"
@@ -53,15 +53,15 @@ _A label may be placed alone on a line, or with an instruction (or data) immedia
 
 wAx allows symbol redefinition without restriction. If a symbol is defined when its label is used as an operand, the operand will always be the symbol's value _at the time the label is used_. Since developers may lose track of multiple definitions, redefinition is discouraged.
 
-### Forward Reference Label
+### Forward Reference Symbol
 
-While other labels (@[0-9], @[A-Z], and @@) keep their values after definition, the forward reference label @. is cleared whenever it is used as an operand, allowing it to be used as a forward reference multiple times:
+While symbols with other labels (@[0-9], @[A-Z], and @@) keep their values after definition, the forward reference symbol (called @&) is cleared whenever it is used as an operand, allowing it to be used as a forward reference multiple times:
 
 ```wax
-.A*    BCC @. ; BRANCH TO THE NEXT @.
+.A*    BCC @& ; BRANCH TO THE NEXT @&
 .A*    BRK
-.A* @. BEQ -> ; BRANCH TO THE NEXT @.
+.A* @& BEQ @&> ; BRANCH TO THE NEXT @&
 .A*    BRK
-.A* @. ORA $FB
+.A* @& ORA $FB
 .A;    etc...
 ```
