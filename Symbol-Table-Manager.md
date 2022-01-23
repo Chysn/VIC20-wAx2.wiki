@@ -19,11 +19,11 @@ On a line by itself, @ shows the symbol table. It will show you the following in
 There are two ways to set the value associated with a label:
 
 ```wax
-.A addr @name
+.A addr label
 .@ label addr
 .@ label byte
 ```
-where _addr_ is a valid 16-bit hexadecimal value, and _name_ is a valid label name (@0 ~ @9, @A ~ @Z, @@, and @&). _byte_ is a valid 8-bit hexadecimal value, which will be converted to a 16-bit value.
+where _addr_ is a valid 16-bit hexadecimal value, and _label_ is a valid label name (@0 ~ @9, @A ~ @Z, @@, and @&). _byte_ is a valid 8-bit hexadecimal value, which will be converted to a 16-bit value.
 
 ## Clearing the Symbol Table
 
