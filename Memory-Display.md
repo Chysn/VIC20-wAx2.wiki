@@ -16,6 +16,22 @@ The list will immediately stop if you press the STOP key.
 
 You may cursor up to a hex display line and change one or more of the values, and press RETURN. wAx will enter the memory editor after this.
 
+### Text Display
+
+To see a text display listing with 12 bytes per line, enter
+
+```wax
+.I [from] [to]
+```
+
+wAx will display memory as text, 12 bytes per line. If no _to_ is provided, 16 lines will be displayed. You can display more by pressing RETURN.
+
+If you hold down SHIFT while the text display is listing, the text display will continue to run until you release SHIFT (or disengage SHIFT LOCK).
+
+The list will immediately stop if you press the STOP key.
+
+You may cursor up to a text display line and change one or more of the characters, and press RETURN. wAx will enter the memory editor after this.
+
 ### Binary Display
 
 To see a binary display listing with one byte per line, enter
@@ -34,18 +50,3 @@ The list will immediately stop if you press the STOP key.
 
 You may cursor up to a binary display line and change one or more of the bits, and press RETURN. wAx will enter the memory editor after this.
 
-## Text Display
-
-To see a text display listing with 12 bytes per line, enter
-
-```wax
-.I [from] [to]
-```
-
-wAx will display memory as text, 12 bytes per line. If no _to_ is provided, 16 lines will be displayed. You can display more by pressing RETURN.
-
-If you hold down SHIFT while the text display is listing, the text display will continue to run until you release SHIFT (or disengage SHIFT LOCK).
-
-The list will immediately stop if you press the STOP key.
-
-You may cursor up to a text display line and change one or more of the characters, and press RETURN. wAx will enter the memory editor after this.
