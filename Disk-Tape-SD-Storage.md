@@ -26,6 +26,22 @@ The specified program will be loaded into memory using the program's two-byte he
 
 **Note**: Memory Load will clear your breakpoint before starting.
 
+## File Listing
+
+If the current device is a disk drive or SD reader, you may obtain a file listing with:
+
+```wax
+.F
+```
+
+Optionally, you may restrict the display to certain files by providing a partial filename for search:
+
+```wax
+.F "partial filename"
+```
+
+The file listing will be formatted with .L, in such a way that you may cursor up to the line and press RETURN to load a file.
+
 ## Selecting the Device
 
 When wAx is started, it defaults to device #8. You can change the device number by either initiating a BASIC LOAD command followed by pressing Stop, or by setting the device address in memory:
