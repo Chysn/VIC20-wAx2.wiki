@@ -1,8 +1,14 @@
-https://youtu.be/OpsAa4LsbCs
+The value of registers, processor status, stack pointer, and program counter after the last G or SYS may be viewed with:
+
+```wax
+.R
+```
 
 Registers for the next SYS may be set with
 
-**;ac [xr] [yr] [pr]**
+```wax
+;ac [xr] [yr] [pr]
+```
 
 where:
 
@@ -25,4 +31,4 @@ The A,X,Y, and P save locations will be set. The stack pointer and program count
 
 When the register editor is displayed, you're seeing the actual contents of the registers at the time of the last BRK.
 
-However, when you _edit_ these values, you're editing the "saved register" locations that BASIC reads and uses to set registers during the execution of the SYS command. The wAx left-arrow command (Subroutine Execution) uses the BASIC SYS command, so it will use these values, as well.
+However, when you _edit_ these values, you're editing the "saved register" locations that BASIC reads and uses to set registers during the execution of the SYS command. The wAx G tool (Go) uses the BASIC SYS command, so it will use these values, as well.
