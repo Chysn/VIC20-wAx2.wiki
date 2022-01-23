@@ -46,8 +46,8 @@
 
 ```wax
 .B addr        ; Set breakpoint, enable BRK trapping
-.B            ; Clear breakpoint, enable BRK trapping
-STOP/RESTORE ; Disable BRK trapping
+.B             ; Clear breakpoint, enable BRK trapping
+STOP/RESTORE   ; Disable BRK trapping
 ```
 
 ### Memory Save/Load
