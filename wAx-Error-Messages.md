@@ -2,7 +2,7 @@ wAx adds several additional BASIC error messages, which can occur in both direct
 
 ## ?ASSEMBLY ERROR
 
-You'll get an Assembly Error during any invalid assembly operation during the **@** command, including bad syntax, unknown instructions, out-of-range operands, etc.
+You'll get an Assembly Error during any invalid assembly operation during the Assemble command, including bad syntax, unknown instructions, out-of-range operands, etc.
 
 ```wax
 Example
