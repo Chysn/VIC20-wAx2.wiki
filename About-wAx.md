@@ -9,4 +9,6 @@ wAx also has a user plug-in manager, with a documented API so that you can write
 wAx is an open-source product, released under the M.I.T. license. It was crafted to be the finest native assembler for the VIC-20 that no-money can buy. I hope you enjoy it.
 
 Live Long and Prosper,
+
+
 Jason
