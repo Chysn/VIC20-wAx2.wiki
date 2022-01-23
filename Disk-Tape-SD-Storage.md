@@ -28,7 +28,7 @@ The specified program will be loaded into memory using the program's two-byte he
 
 ## File Listing
 
-If the current device is a disk drive or SD reader, you may obtain a file listing with:
+If the current device is a disk drive or SD card reader, you may obtain a file listing with:
 
 ```wax
 .F
