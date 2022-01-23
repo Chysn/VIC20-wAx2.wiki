@@ -38,7 +38,7 @@
 * [Appendix B: wAx Memory Usage](https://github.com/Chysn/VIC20-wax2/wiki/wAx-Memory-Usage)
 * [Appendix C: Quick Reference](https://github.com/Chysn/VIC20-wax2/wiki/Quick-Reference)
 
-# Assembling wAx
+## Assembling wAx
 
 The wAx source code targets the xa cross assembler (https://www.floodgap.com/retrotech/xa/). Various degrees of modifications may need to be performed to target other assemblers, especially with respect to label redefinition syntax (-loop), data pseudo-ops (.byte, etc), and sometimes (more annoyingly) case for text data.
 
@@ -56,15 +56,15 @@ printf "\x00\xa0" | cat - wax2.bin > wax
 
 Then, transfer the file to your favorite VIC-20 storage medium and LOAD "WAX",device,1
 
-# Starting wAx
+## Starting wAx
 
-## From Cartridge
+### From Cartridge
 
 With your VIC-20 turned off, plug the wAx cartridge in, then power up your VIC. Start wAx with
 
 **SYS 40960**
 
-## From Disk or SD Card
+### From Disk or SD Card
 
 Load wAx with
 
