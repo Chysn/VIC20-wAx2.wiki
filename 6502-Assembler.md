@@ -1,9 +1,7 @@
-**Direct Mode**: https://youtu.be/04QsWkK4ksU **BASIC**: https://youtu.be/xDrt2aTW60Q
-
 To assemble instructions, enter
 
 ```wax
-@addr mne [operand]
+.A addr mne [operand]
 ```
 
 where _addr_ is a valid 16-bit hexadecimal address, _mne_ is a 6502 mnemonic, and _operand_ is a valid operand. A description of the 6502 instructions is beyond the scope of this document.
@@ -15,7 +13,7 @@ wAx will assemble the instruction at the specified address. If the instruction w
 wAx stops parsing text after a semicolon, so everything after a semicolon is a comment.
 
 ```wax
-@1800 AND #$01 ; MASK BIT 0
+.A 1800 AND #$01 ; MASK BIT 0
 ```
 
 ## Immediate Mode Operands
@@ -23,23 +21,23 @@ wAx stops parsing text after a semicolon, so everything after a semicolon is a c
 wAx supports several types of operands for immediate mode instructions (e.g., LDA #)
 
 ```wax
-@1800 LDA #$0C        ; HEX BYTE
-@1802 LDY #"J"        ; PETSCII CHARACTER
-@1804 AND #%11110000  ; BINARY BYTE
-@1806 CMP #250        ; BASE-10 BYTE
+.A 1800 LDA #$0C        ; HEX BYTE
+.A 1802 LDY #"J"        ; PETSCII CHARACTER
+.A 1804 AND #%11110000  ; BINARY BYTE
+.A 1806 CMP #250        ; BASE-10 BYTE
 ```
 ## Accumulator Mode Operand
 
 wAx supports both explicit and implicit syntax for accumulator mode instructions (ROR, ROL, LSR, ASL):
 
 ```wax
-@1800 ROR A  ; TAKE YOUR
-@1802 ROR    ; PICK!
+.A 1800 ROR A  ; TAKE YOUR
+.A 1802 ROR    ; PICK!
 ```
 
 ## Entering Data
 
-For additional details, see [Memory Editor](https://github.com/Chysn/wAx/wiki/Memory-Editor).
+For additional details, see [Memory Editor](https://github.com/Chysn/VIC20-wAx2/wiki/Memory-Editor).
 
 In addition to 6502 code, you may also enter program data with the @ tool. The following formats are supported:
 
@@ -48,7 +46,7 @@ In addition to 6502 code, you may also enter program data with the @ tool. The f
 You may enter quoted text of up to 16 characters:
 
 ```wax
-@1800 "YOUR TEXT HERE"
+.A 1800 "YOUR TEXT HERE"
 ```
 
 ### Hex Bytes
@@ -56,7 +54,7 @@ You may enter quoted text of up to 16 characters:
 You may enter up to four bytes (in direct mode) or up to eight bytes (in a BASIC program) using a colon:
 
 ```wax
-@1800 :1A 2B 3C 4D
+.A 1800 :1A 2B 3C 4D
 ```
 
 ### Binary Bytes
@@ -64,7 +62,7 @@ You may enter up to four bytes (in direct mode) or up to eight bytes (in a BASIC
 You may enter one binary byte (eight bits) using a percent sign:
 
 ```wax
-@1800 %00110001
+.A 1800 %00110001
 ```
 
 ## The Persistent Counter
@@ -72,32 +70,32 @@ You may enter one binary byte (eight bits) using a percent sign:
 wAx keeps track of the address _after_ the last-assembled instruction. This address can be inserted into your code with the asterisk (*). This is especially useful when using BASIC programs for assembly. So instead of writing this:
 
 ```wax
-10 @1800 LDA #"J"
-20 @1802 JSR $FFD2
-30 @1805 BRK
+10 .A 1800 LDA #"J"
+20 .A 1802 JSR $FFD2
+30 .A 1805 BRK
 ```
 you can write this:
 
 ```wax
-10 @1800 LDA #"J"
-20 @*    JSR $FFD2
-30 @*    BRK
+10 .A 1800 LDA #"J"
+20 .A *    JSR $FFD2
+30 .A *    BRK
 ```
 
 This allows you to easily relocate the code by changing its address on the first line.
 
-You may set the address of the persistent counter by using the * tool:
+The * is called the "Command Pointer." You may set the address of the Command Pointer by using the * tool:
 
 ```wax
  5 *1800
-10 @*    LDA #"J"
-20 @*    JSR $FFD2
-30 @*    BRK
+10 .A * LDA #"J"
+20 .A * JSR $FFD2
+30 .A * BRK
 ```
 
-An * is replaced with the persistent counter address in wAx commands, except for within the * tool itself, and within quoted strings. If, for some reason, you use it as an operand, remember to use $:
+An * is replaced with the Command Pointer address in wAx commands, except for within the * tool itself, and within quoted strings. If, for some reason, you use it as an operand, remember to use $:
 
 ```wax
-@1800 JSR $CB1E
-@1803 JMP $*
+.A 1800 JSR $CB1E
+.A 1803 JMP $*
 ```
