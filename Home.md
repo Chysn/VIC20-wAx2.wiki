@@ -1,6 +1,7 @@
 ## Table of Contents
 
 * [About wAx](https://github.com/Chysn/VIC20-wax2/wiki/About-wAx)
+* [The Command Pointer](https://github.com/Chysn/VIC20-wAx2/wiki/The-Command-Pointer)
 * [6502 Disassembler](https://github.com/Chysn/VIC20-wax2/wiki/6502-Disassembler)
 * [6502 Assembler](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler)
     * [Comments](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#comments)
