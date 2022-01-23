@@ -1,72 +1,67 @@
-wAx is a "somewhat symbolic assembler." Addresses can be represented as single-character labels prefixed with the minus sign. _A label name may be a digit (0-9) or letter (A-Z). There is also one special label -@, [which is discussed here](https://github.com/Chysn/wAx/wiki/Labels#special-label--)_.
+wAx is a "somewhat symbolic assembler." Addresses can be represented as single-character labels prefixed with the @ sigil. _A label name may be a digit (0-9), a letter (A-Z), or an @ sign. There's also a special label, @., which is always a forward reference (see Forward Reference Label, below).
 
 ```wax
-10 @1800 LDA #"J"
-20 @*    LDY #22
-30 @* -P JSR $FFD2
-40 @*    DEY
-50 @*    BNE -P
-60 @*    RTS
+10 .A 1800 LDA #"J"
+20 .A *    LDY #22
+30 .A * @P JSR $FFD2
+40 .A *    DEY
+50 .A *    BNE @P
+60 .A *    RTS
 ```
+The address of a label can be assigned in two ways:
+
+```wax
+.A addr @name ; or,
+.@ @name addr
+```wax
 
 Labels can be used before they are assigned to an address (called a "forward reference"), like this:
 
 ```wax
-100 @*    LDA $912D
-110 @*    AND #%01000000
-120 @*    BEQ -2
-130 @*    JMP $EABF
-140 @* -2 LDY $FA
-150 @;    etc...
+100 .A *    LDA $912D
+110 .A *    AND #%01000000
+120 .A *    BEQ @2
+130 .A *    JMP $EABF
+140 .A * @2 LDY $FA
+150 .A *    etc...
 ```
 
 ### High and Low Bytes
 
-For instructions that require one-byte operands (immediate, zeropage, and X/Y indirect instructions), you may specify the high or low byte of a symbol's value by placing L or H immediately after its label (with no space):
+For instructions that require one-byte operands (immediate, zeropage, and X/Y indirect instructions), you may specify the high or low byte of a symbol's value by placing > or < immediately before its label:
 
 ```wax
-10 @900F -C ; SCREEN AND BORDER COLOR
-100 *A000
-105 @*     SEI
-110 @*     LDA #-IL  ; LOW BYTE OF IRQ HANDLER ADDRESS
-115 @*     STA $0314
-120 @*     LDA #-IH  ; HIGH BYTE OF IRQ HANDLER ADDRESS
-125 @*     STA $0315
-130 @*     CLI
-140 @*     RTS
-145 @* -I
-150 @*     INC -C
-155 @*     JMP $EABF
+10 .@- ; CLEAR SYMBOL TABLE
+15 .@ @C 900F ; SCREEN COLOR
+20 .@ @V 0314 ; IRQ VECTOR
+100 .* 6000
+105 .A *     SEI
+110 .A *     LDA #<@I  ; LOW BYTE OF IRQ HANDLER ADDRESS
+115 .A *     STA @V
+120 .A *     LDA #>@I  ; HIGH BYTE OF IRQ HANDLER ADDRESS
+125 .A *     STA @V+1
+130 .A *     CLI
+140 .A *     RTS
+145 .A * @I
+150 .A *     INC @C
+155 .A *     JMP $EABF
 ```
 
 _A label may be placed alone on a line, or with an instruction (or data) immediately after it on the same line._
 
 ### Redefinition
 
-wAx allows symbol redefinition without restriction. If a symbol is defined when its label is used as an operand, the operand will always be the symbol's value _at the time the label is used_. Since developers may lose track of multiple definitions, redefinition is discouraged. If you need a useful convention for local loops, see the special label -@, described in the next section.
+wAx allows symbol redefinition without restriction. If a symbol is defined when its label is used as an operand, the operand will always be the symbol's value _at the time the label is used_. Since developers may lose track of multiple definitions, redefinition is discouraged.
 
-### Special Label -@
+### Forward Reference Label
 
-You may use -@ for anything you can use labels for; but it is designed to be a local looping label. -@ can be re-defined and re-used throughout your program as needed, to take the pressure off of symbol table entries:
-
-```wax
-5 @FFD2 -O ; DEFINE LABEL FOR CHROUT
-10 *1800
-15 @*    LDY #11
-20 @* -@ LDA -D,Y
-25 @*    JSR -O
-30 @*    DEY
-35 @*    BNE -@
-40 @*    RTS
-50 @* -D "HELLO WORLD"
-```
-Unlike other labels, the special label's definition can be cleared during assembly by using the -> label. This allows -@ to be used as a forward reference multiple times:
+While other labels (@[0-9], @[A-Z], and @@) keep their values after definition, the forward reference label @. is cleared whenever it is used as an operand, allowing it to be used as a forward reference multiple times:
 
 ```wax
-@*    BCC -> ; BRANCH TO THE NEXT -@
-@*    BRK
-@* -@ BEQ -> ; BRANCH TO THE NEXT -@
-@*    BRK
-@* -@ ORA $FB
-@;    etc...
+.A*    BCC @. ; BRANCH TO THE NEXT @.
+.A*    BRK
+.A* @. BEQ -> ; BRANCH TO THE NEXT @.
+.A*    BRK
+.A* @. ORA $FB
+.A;    etc...
 ```
