@@ -6,6 +6,7 @@
     * [Comments](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#comments)
     * [Immediate Mode Operands](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#immediate-mode-operands)
     * [Accumulator Mode Operand](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#accumulator-mode-operand)
+    * [Arithmetic](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#arithmetic)
     * [Entering Data](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#entering-data)
     * [The Persistent Counter](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#the-persistent-counter)
 * Advanced Assembler Topics
