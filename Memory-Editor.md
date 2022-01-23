@@ -1,4 +1,4 @@
-wAx offers three kinds of memory editors: A hex editor that can update up to four values per line, a text editor that can update up to sixteen characters per line, and a binary editor that can update one binary byte.
+wAx offers three kinds of memory editors in addition to the Assembler: A hex editor that can update up to four values per line, a text editor that can update up to sixteen characters per line, and a binary editor that can update one binary byte.
 
 ## Hex Editor
 
