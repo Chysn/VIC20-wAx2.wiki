@@ -115,3 +115,12 @@ An * is replaced with the Command Pointer address in wAx commands, except for wi
 .A 1800 JSR $CB1E
 .A 1803 JMP $*
 ```
+
+When the Command Pointer is changed _during execution of a BASIC program_, wAx sets the CP variable. For example
+
+```wax
+10 .M 1000 1200
+20 PRINT "END:",CP-1
+```
+
+Note that CP is set to the _next_ address that would have been used, so CP-1 will be the _last_ address that wAx used.
