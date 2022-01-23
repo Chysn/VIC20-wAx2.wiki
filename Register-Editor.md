@@ -7,7 +7,7 @@ The value of registers, processor status, stack pointer, and program counter aft
 Registers for the next SYS may be set with
 
 ```wax
-;ac [xr] [yr] [pr]
+.;ac [xr] [yr] [pr]
 ```
 
 where:
@@ -32,3 +32,5 @@ The A,X,Y, and P save locations will be set. The stack pointer and program count
 When the register editor is displayed, you're seeing the actual contents of the registers at the time of the last BRK.
 
 However, when you _edit_ these values, you're editing the "saved register" locations that BASIC reads and uses to set registers during the execution of the SYS command. The wAx G tool (Go) uses the BASIC SYS command, so it will use these values, as well.
+
+Note: ; is an alias for R, so they can be used interchangeably.
