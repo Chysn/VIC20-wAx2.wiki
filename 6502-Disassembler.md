@@ -1,14 +1,10 @@
-https://youtu.be/ObDbgTEe60A
-
 To disassemble instructions, enter
 
 ```wax
-.[addr]
+.D [from] [to]
 ```
 
-where _addr_ is a valid 16-bit hexadecimal address. If _addr_ is not provided, wAx will disassemble from the persistent counter address.
-
-wAx will disassemble 16 lines of instructions starting at the specified address. You can display more by pressing RETURN.
+where _from_ is a valid 16-bit hexadecimal address. If _from_ is not provided, wAx will disassemble from the Command Pointer address. If _to_ is not provided, wAx will disassemble 16 lines of instructions starting at the specified address. You can display more by pressing RETURN.
 
 If you hold down Shift while the disassembly is listing, the disassembly will continue to run until you release Shift (or disengage Shift Lock).
 
