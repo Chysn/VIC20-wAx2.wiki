@@ -55,9 +55,9 @@ STOP/RESTORE   ; Disable BRK trapping
 ```wax
 .S start end+1 ["filename"] ; Save
 .L ["filename"]             ; Load
-.F                        ; Show all files
-.F ["partial filename"]   ; Show selected files
-.A:00BA device            ; Set device number (as hex)
+.F                          ; Show all files
+.F ["partial filename"]     ; Show selected files
+.A:00BA device              ; Set device number (as hex)
 ```
 
 ### Transfer and Pattern Fill
