@@ -6,7 +6,7 @@ You'll get an Assembly Error during any invalid assembly operation during the **
 
 ```wax
 Example
-@1000 STA #$42
+.A 1000 STA #$42
 ```
 
 ## ?MISMATCH ERROR
@@ -15,7 +15,7 @@ The Mismatch Error indicates that one or more of the true/false assertions faile
 
 ```wax
 Example
-=C000 42
+.= C000 42
 ```
 
 ## ?TOO FAR ERROR
@@ -24,7 +24,7 @@ The Too Far Error indicates that the relative branch operand is out of range.
 
 ```wax
 Example
-@1800 BCC $4200
+.A 1800 BCC $4200
 ```
 
 ## ?CAN'T RESOLVE ERROR
@@ -33,19 +33,19 @@ The Can't Resolve Error indicates that a forward definition cannot be resolved. 
 
 ```wax
 Example
-@1800 JSR -D
-@1800 INY
-@1801 -D
+.A 1800 JSR @D
+.A 1800 INY
+.A 1801 @D
 ```
 
 ## ?SYMBOL ERROR
 
 The Symbol Error is a catch-all error for symbolic assembly issues. It can mean
 
-1. The label is invalid. There's a missing or illegal character after the label sigil (minus sign). Valid labels are digits (0-9), letters (A-Z), the special label -@, and the special forward reference redefinition ->
+1. The label is invalid. There's a missing or illegal character after the label sigil (@). Valid labels are digits (0-9), letters (A-Z), and the forward reference label @&
 1. Too many symbols have been defined. Up to 18 labels may be defined, and up to 12 unresolved forward definitions can be stored
 
 ```wax
 Example
-@1000 ORA -#
+.A 1000 ORA @#
 ```
