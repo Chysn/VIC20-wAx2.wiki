@@ -24,6 +24,20 @@ Where _addr_ is a valid 16-bit hexadecimal address, and _string_ is a PETSCII st
 
 wAx will update the memory at the specified address. If the string was updated in direct mode, wAx will provide a prompt for the next address after the end of the string. You may enter additional values, or press RETURN. At each prompt, you may choose Hex Editor or Text Editor.
 
+### About Quotation Marks
+
+If you want to use quotation marks within text, you may do so. A quotation mark ends a string only when nothing follows the quotation mark. So, you may do something like this:
+
+```wax
+. A 1800 "I SAID, "HEY!""
+```wax
+
+The closing quotation mark is, in fact, optional. However, you may wish to use a closing quotation mark for aesthetic reasons, or to preserve trailing spaces:
+
+```wax
+.A 1800 "HIGH SCORE:    "
+```
+
 ## Binary Editor
 
 To edit a memory location as a binary number, use
