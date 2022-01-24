@@ -22,7 +22,7 @@ To load from disk, tape, or SD to memory, use:
 
 Where _filename_ is a quoted string of up to 19 characters in length. The _filename_ may be omitted if you are loading from tape. In this case, the next program on tape will be loaded.
 
-The specified program will be loaded into memory using the program's two-byte header. If you loaded from disk, the start and end addresses of the program will be displayed.
+The specified program will be loaded into memory using the program's two-byte header. After the load is complete, the start and end addresses of the program will be displayed, formatted as a Disassemble command.
 
 **Note**: Memory Load will clear your breakpoint before starting.
 
