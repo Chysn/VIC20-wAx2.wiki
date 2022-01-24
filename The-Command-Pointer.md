@@ -15,7 +15,7 @@ you can write this:
 
 This allows you to easily relocate the code by changing its address on the first line.
 
-The * is called the "Command Pointer." You may set the address of the Command Pointer by using the * tool:
+You may set the address of the Command Pointer by using the * tool:
 
 ```wax
  5 *1800
@@ -24,7 +24,7 @@ The * is called the "Command Pointer." You may set the address of the Command Po
 30 .A * BRK
 ```
 
-An * is replaced with the Command Pointer address in wAx commands, except for within the * tool itself, and within quoted strings. If, for some reason, you use it as an operand, remember to use $:
+An asterisk is replaced with the Command Pointer address in wAx commands, except within quoted strings. If, for some reason, you use it as an operand, remember to use $:
 
 ```wax
 .A 1800 JSR $CB1E
