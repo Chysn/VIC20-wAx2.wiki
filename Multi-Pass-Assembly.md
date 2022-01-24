@@ -3,12 +3,12 @@
 The cartridge version of wAx stores the symbol table between $02a2 and $02ff. Each label takes three bytes, and each forward reference record takes three bytes. One additional byte is used to count the number of unresolved forward references since the last Command Pointer set using the * tool. Based on this storage configuration, the symbol table limits are as follows:
 
 * 18 user-defined labels
-* 1 special label (@.)
+* 1 forward reference label (@&)
 * 12 unresolved forward reference records
 
 ## Symbol Behavior
 
-The user-defined labels stay defined until the symbol table is clear. The special label can be cleared (for use as a forward reference) with @. as an operand. The unresolved forward reference records are de-allocated when the the reference is resolved.
+The user-defined labels stay defined until the symbol table is clear. The forward reference label is cleared by using @& as an operand. The unresolved forward reference records are de-allocated when the the reference is resolved.
 
 ## Handling Forward Reference Overflow
 
