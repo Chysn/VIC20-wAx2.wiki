@@ -1,5 +1,3 @@
-https://youtu.be/WIVCdi7Y8Ss
-
 ## Set a Breakpoint
 
 To set the breakpoint, use
