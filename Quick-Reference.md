@@ -1,10 +1,10 @@
-### Disassemble from Address
+## Disassemble from Address
 
 ```wax
 .D [from] [to] ; Official 6502 instructions
 .E [from] [to] ; Plus Undocumented instructions
 ```
-### Assemble at Address
+## Assemble at Address
 
 ```wax
 .A addr mne [operand]
@@ -13,7 +13,7 @@
 .A addr %bbbbbbbb
 ```
 
-### Symbol Management
+## Symbol Management
 
 ```wax
 .* addr ; Set Command Pointer
@@ -21,28 +21,28 @@
 .@-     ; Clear symbol table
 ```
 
-### Memory Display
+## Memory Display
 
 ```wax
 .M [from] [to] ; Hex
 .% [from] [to] ; Binary
 .I [from] [to] ; Text
 ```
-### Register Management
+## Register Management
 
 ```wax
 .R    ; Display registers
 ;ac [xr] [yr] [pr]
 ```
 
-### Execute Subroutine
+## Execute Subroutine
 
 ```wax
 .G addr ; Left-arrow
 .G      ; Continue after BRK
 ```
 
-### Breakpoint Management
+## Breakpoint Management
 
 ```wax
 .B addr        ; Set breakpoint, enable BRK trapping
@@ -50,7 +50,7 @@
 STOP/RESTORE   ; Disable BRK trapping
 ```
 
-### Disk/Tape/SD Storage
+## Disk/Tape/SD Storage
 
 ```wax
 .S start end+1 ["filename"] ; Save
@@ -60,7 +60,7 @@ STOP/RESTORE   ; Disable BRK trapping
 .A:00BA device              ; Set device number (as hex)
 ```
 
-### Transfer and Pattern Fill
+## Transfer and Pattern Fill
 
 ```wax
 .T start end target  ; Copy
@@ -68,12 +68,12 @@ STOP/RESTORE   ; Disable BRK trapping
 .T start end *       ; ,,
 ```
 
-### Compare
+## Compare
 ```
 .T [start1] [end1] [start2]
 ```
 
-### Search
+## Search
 
 ```wax
 .H addr:nn [nn] [nn] [nn] [nn] [nn] [nn] [nn]
@@ -81,20 +81,20 @@ STOP/RESTORE   ; Disable BRK trapping
 .H addr mne [operand]
 ```
 
-### Assertion Tester
+## Assertion Tester
 
 ```wax
 .= addr nn [nn] [nn] [nn] [nn] [nn] [nn] [nn]
 ```
 
-### Numeric Conversion
+## Numeric Conversion
 
 ```wax
 .$ hh[hh]  ; Hex to base-10
 .# number  ; Base-10 to Hex
 ```
 
-### BASIC Stage
+## BASIC Stage
 
 ```wax
 .↑ start-page [end-page] [NEW]  ; Set stage address
