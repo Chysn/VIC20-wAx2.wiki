@@ -3,7 +3,7 @@
 To set the breakpoint, use
 
 ```wax
-.B [addr]
+.B addr
 ```
 
 where _addr_ is a valid 16-bit hexadecimal address. This will set the breakpoint at the specified address. wAx will update the display to show you the instruction at the specified breakpoint. If the breakpoint set was successful, the instruction will be in reverse text. If the instruction is in regular text, it means you attempted to set a breakpoint in ROM, which cannot be done.
