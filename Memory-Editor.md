@@ -35,7 +35,7 @@ If you want to use quotation marks within text, you may do so. A quotation mark 
 The closing quotation mark is, in fact, optional. However, you may wish to use a closing quotation mark for aesthetic reasons, or to preserve trailing spaces:
 
 ```wax
-.A 1800 "HIGH SCORE:    "
+.A 1800 "HI SCORE:    "
 ```
 
 ## Binary Editor
