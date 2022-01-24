@@ -1,4 +1,4 @@
-## Set the Breakpoint
+## Setting the Breakpoint
 
 To set the breakpoint, use
 
@@ -12,7 +12,7 @@ If your breakpoint is shown during disassembly, it will be in reverse text to re
 
 When the program encounters a BRK during execution, if the BRK trapping system is enabled, wAx will handle the break by showing the register and program counter display.
 
-## Clear the Breakpoint
+## Clearing the Breakpoint
 
 To clear the breakpoint, use
 
@@ -22,7 +22,7 @@ To clear the breakpoint, use
 
 Entering **.B** on a line by itself clears the breakpoint (and restores the original breakpoint byte), but enables BRK trapping.
 
-## Disable Breakpoint Trapping
+## Disabling Breakpoint Trapping
 
 When wAx is first started, it sets the BRK interrupt so that it can trap BRK instructions and show the Register Display.
 
