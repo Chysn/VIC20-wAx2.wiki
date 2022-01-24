@@ -63,14 +63,14 @@ STOP/RESTORE   ; Disable BRK trapping
 ### Transfer and Pattern Fill
 
 ```wax
-.T start end target ; Copy
-.A start "pattern"  ; Pattern Fill
-.T start end *      ; ,,
+.T start end target  ; Copy
+.A start "pattern"   ; Pattern Fill
+.T start end *       ; ,,
 ```
 
 ### Compare
 ```
-.T [start] [to] [target]
+.T [start1] [end1] [start2]
 ```
 
 ### Search
