@@ -28,6 +28,7 @@
     * [Hex Search](https://github.com/Chysn/VIC20-wax2/wiki/Search#hex-search)
     * [Text Search](https://github.com/Chysn/VIC20-wax2/wiki/Search#text-search)
     * [Code Search](https://github.com/Chysn/VIC20-wax2/wiki/Search#code-search)
+* [Compare](https://github.com/Chysn/VIC20-wAx2/wiki/Compare)
 * [Assertion Tester](https://github.com/Chysn/VIC20-wax2/wiki/Assertion-Tester)
 * [Numeric Conversion](https://github.com/Chysn/VIC20-wax2/wiki/Numeric-Conversion)
 * [User Tool](https://github.com/Chysn/VIC20-wax2/wiki/User-Plug-In)
