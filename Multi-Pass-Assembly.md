@@ -41,11 +41,11 @@ Such a BASIC program would look like this:
 
 After 12 iterations of the FOR/NEXT loop, the forward reference table is exceeded, and there's no place to store the 13th-25th references. So wAx increments the BASIC variable UR% (unresolved reference count). Line 130 checks for unresolved references and, if there are any, goes back for a second pass. On the second pass, the value of the label @F is now known, and the assembly may finish.
 
-You won't need to do this check for every program. If you're concerned about the number of forward references, you can check the symbol table after assembly. If the last line of the symbol table has a > value, like this
+You won't need to do this check for every program. If you're concerned about the number of forward references, you can check the symbol table after assembly. If the last line of the symbol table has a ? value, like this
 
 ```wax
 .@
- * 194e >02
+ * 194e ?02
 ```
 
 then you have unresolvable references, and you should add the BASIC code to make a second assembler pass.
