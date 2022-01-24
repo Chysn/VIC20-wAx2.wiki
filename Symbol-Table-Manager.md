@@ -37,7 +37,7 @@ _The wAx symbol table is stored between $02a2 and $02ff. This memory is not addr
 
 ## Symbol Table Limits
 
-The cartridge version of wAx stores the symbol table between $02a2 and $02ff. Each label takes three bytes, and each forward reference record takes three bytes. One additional byte is used to count the number of unresolved forward references since the last Command Pointer set using the * tool. Based on this storage configuration, the symbol table limits are as follows:
+wAx stores the symbol table between $02a2 and $02ff. Each label takes three bytes, and each forward reference record takes three bytes. One additional byte is used to count the number of unresolved forward references since the last Command Pointer set using the * tool. Based on this storage configuration, the symbol table limits are as follows:
 
 * 18 user-defined labels
 * 1 forward reference label (@&)
