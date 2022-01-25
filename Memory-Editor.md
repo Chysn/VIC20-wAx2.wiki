@@ -38,6 +38,14 @@ The closing quotation mark is, in fact, optional. However, you may wish to use a
 .A 1800 "HI SCORE:    "
 ```
 
+### Using Screen Codes
+
+wAx will convert PETSCII values to screen code values if you put a slash (/) before the opening quotation mark:
+
+```wax
+.A 1800 /"SCREEN CODES"
+```
+
 ## Binary Editor
 
 To edit a memory location as a binary number, use
