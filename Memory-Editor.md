@@ -32,7 +32,7 @@ If you want to use quotation marks within text, you may do so. A quotation mark 
 . A 1800 "I SAID, "HEY!""
 ```
 
-The closing quotation mark is, in fact, optional. However, you may wish to use a closing quotation mark for aesthetic reasons, or to preserve trailing spaces:
+The closing quotation mark is, in fact, optional. However, you may wish to use a closing quotation mark for aesthetic reasons, or if your text ends in a quotation mark (as above), or to preserve trailing spaces:
 
 ```wax
 .A 1800 "HI SCORE:    "
