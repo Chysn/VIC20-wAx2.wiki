@@ -46,6 +46,8 @@ wAx will convert PETSCII values to screen code values if you put a slash (/) bef
 .A 1800 /"SCREEN CODES"
 ```
 
+_Note that the M and I tools display PETSCII characters and not screen codes, so you may not see the expected text when using screen codes._
+
 ## Binary Editor
 
 To edit a memory location as a binary number, use
