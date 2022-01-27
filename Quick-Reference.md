@@ -46,9 +46,9 @@
 ## Breakpoint Management
 
 ```wax
-.B addr        ; Set breakpoint, enable BRK trapping
-.B             ; Clear breakpoint, enable BRK trapping
-STOP/RESTORE   ; Disable BRK trapping
+.B addr        ; Set breakpoint, enable wAx BRK trapping
+.B             ; Clear breakpoint, enable wAx BRK trapping
+STOP/RESTORE   ; Disable wAx BRK trapping
 ```
 
 ## Disk/Tape/SD Storage
