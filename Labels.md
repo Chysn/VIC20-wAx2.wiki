@@ -55,9 +55,9 @@ _A label may be placed alone on a line, or with an instruction (or data) immedia
 
 wAx allows symbol redefinition without restriction. If a symbol is defined when its label is used as an operand, the operand will always be the symbol's value _at the time the label is used_. If a symbol is undefined when its label is used, it will be recorded as a forward reference, to be filled in when the value is known.
 
-## Forward Reference Symbol
+## Forward Reference Label @&
 
-While symbols with other labels (@[0-9], @[A-Z], and @@) keep their values after definition, the forward reference symbol (called @&) is cleared whenever it is used as an operand, allowing it to be used as a forward reference multiple times:
+While other labels (@[0-9], @[A-Z], and @@) keep their values after definition, the forward reference label (called @&) is cleared whenever it is used as an operand, allowing it to be used as a forward reference multiple times:
 
 ```wax
 .A*    BCC @& ; BRANCH TO THE NEXT @&
