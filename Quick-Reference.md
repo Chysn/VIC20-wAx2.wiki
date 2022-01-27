@@ -1,10 +1,10 @@
-## Disassemble from Address
+## Disassembler
 
 ```wax
 .D [from] [to] ; Official 6502 instructions
 .E [from] [to] ; Plus Undocumented instructions
 ```
-## Assemble at Address
+## Assembler/Memory Editor
 
 ```wax
 .A addr mne [operand] [;comment]
@@ -36,7 +36,7 @@
 ;ac [xr] [yr] [pr]
 ```
 
-## Execute Subroutine
+## Go
 
 ```wax
 .G addr ; Left-arrow
@@ -100,4 +100,13 @@ STOP/RESTORE   ; Disable wAx BRK trapping
 ```wax
 .↑ start-page [end-page] [NEW]  ; Set stage address
 .↑                              ; Show stage address range (in pages)
+```
+
+## User Plug-Ins
+```wax
+.U [varies]     ; Invoke Plug-in
+.U?             ; Show parameter template
+.P              ; Show plug-in Menu and Info
+.P "name"       ; Install built-in plug-in
+.P addr         ; Install plug-in by address
 ```
