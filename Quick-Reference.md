@@ -99,5 +99,5 @@ STOP/RESTORE   ; Disable BRK trapping
 
 ```wax
 .↑ start-page [end-page] [NEW]  ; Set stage address
-.↑                              ; Show stage address
+.↑                              ; Show stage address range (in pages)
 ```
