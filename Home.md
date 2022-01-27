@@ -53,7 +53,7 @@ xa -o wax2.bin ~/wAx2/src/wax.asm
 Then, to add a location header for loading on a VIC-20, use the following command (Linux and macOS):
 
 ```wAx
-printf "\x00\xa0" | cat - wax2.bin > wax
+printf "\x00\xa0" | cat - wax2.bin > wax.prg
 ```
 
 Then, transfer the file to your favorite VIC-20 storage medium and LOAD "WAX",device,1
@@ -70,7 +70,7 @@ With your VIC-20 turned off, plug the wAx cartridge in, then power up your VIC. 
 
 Load wAx with
 
-**LOAD "WAX",8,1**
+**LOAD "WAX.PRG",8,1**
 
 When it is loaded, start wAx with
 
