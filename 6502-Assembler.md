@@ -11,7 +11,7 @@ wAx will assemble the instruction at the specified address. If the instruction w
 Note that the comma is an alias for A:
 
 ```wax
-., addr mne [operand]
+., addr mne [operand] [;comment]
 ```
 
 ## Comments
