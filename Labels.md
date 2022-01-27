@@ -62,8 +62,12 @@ While symbols with other labels (@[0-9], @[A-Z], and @@) keep their values after
 ```wax
 .A*    BCC @& ; BRANCH TO THE NEXT @&
 .A*    BRK
-.A* @& BEQ @& ; BRANCH TO THE NEXT @&
+.A* @& 
+.A*    BEQ @& ; BRANCH TO THE NEXT @&
 .A*    BRK
-.A* @& ORA $FB
+.A* @& 
+.A*    ORA $FB
 .A;    etc...
 ```
+
+Note that you cannot define @& and use it as an operand in the same line of code. That's why, in this case, definition happens on separate lines.
