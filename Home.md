@@ -1,6 +1,7 @@
 ## Table of Contents
 
 * [About wAx](https://github.com/Chysn/VIC20-wax2/wiki/About-wAx)
+* [About wAxpander](https://github.com/Chysn/VIC20-wAx2/wiki/About-wAxpander)
 * [6502 Disassembler](https://github.com/Chysn/VIC20-wax2/wiki/6502-Disassembler)
 * [6502 Assembler](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler)
     * [Comments](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#comments)
