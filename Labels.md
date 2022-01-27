@@ -11,9 +11,11 @@ wAx is a "somewhat symbolic assembler." Addresses can be represented as single-c
 The address of a label can be assigned in two ways:
 
 ```wax
-.A addr @name ; addr is a 16-bit address
-.@name value  ; value is a 8- or 16-bit value
+.A addr @name
+.@name value
 ```
+
+Where _name_ is a valid label name, _addr_ is a valid 16-bit address, and _value_ is a valid 8-bit or 16-bit value.
 
 Labels can be used before they are assigned to an address (called a "forward reference"), like this:
 
