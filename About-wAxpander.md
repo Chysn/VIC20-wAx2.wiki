@@ -1,7 +1,7 @@
-wAxpander is a cartridge that includes one 8K ROM chip containing wAx2 at $A000 (Block 5), and 27K of RAM located at:
+wAxpander is a cartridge that includes one 8K ROM chip containing wAx2 at $A000 (Block 5), and 27K of RAM:
 
-* $0400-$07FF, 3K
-* $2000-$7FFF (Blocks 1, 2, and 3), 24K
+* 3K at $0400-$07FF
+* 24K at $2000-$7FFF (Blocks 1, 2, and 3)
 
 When you turn on your VIC-20 with wAxpander installed, the BASIC banner will indicate 27.5K free, which includes the on-board 3.5K plus the 24K starting at Block 1. The 3K at $0400 will be available for machine code, or wAx BASIC stages. Screen and color memory will be positioned as usual with 8K+ expansion.
 
