@@ -2,7 +2,7 @@
 
 ```wax
 .D [from] [to] ; Official 6502 instructions
-.E [from] [to] ; Plus Undocumented instructions
+.E [from] [to] ; Plus "illegal" instructions
 ```
 ## Assembler/Memory Editor
 
