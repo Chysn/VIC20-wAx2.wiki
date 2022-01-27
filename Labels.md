@@ -53,7 +53,7 @@ _A label may be placed alone on a line, or with an instruction (or data) immedia
 
 ## Redefinition
 
-wAx allows symbol redefinition without restriction. If a symbol is defined when its label is used as an operand, the operand will always be the symbol's value _at the time the label is used_. Since developers may lose track of multiple definitions, redefinition is discouraged.
+wAx allows symbol redefinition without restriction. If a symbol is defined when its label is used as an operand, the operand will always be the symbol's value _at the time the label is used_. If a symbol is undefined when its label is used, it will be recorded as a forward reference, to be filled in when the value is known.
 
 ## Forward Reference Symbol
 
