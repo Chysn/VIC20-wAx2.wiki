@@ -42,7 +42,7 @@ Example
 
 The Symbol Error is a catch-all error for symbolic assembly issues. It can mean
 
-1. The symbol name is invalid. There's a missing or illegal character after the @ sigil. Valid names are digits (0-9), letters (A-Z), and the forward reference symbol @&
+1. The symbol name is invalid. There's a missing or illegal character after the @ sigil. Valid names are letters (A ~ Z), numerals (0 ~ 9), @, and the forward reference symbol @&
 1. Too many symbols have been defined. Up to 18 symbols may be defined, and up to 12 unresolved forward definitions can be stored
 
 ```wax
