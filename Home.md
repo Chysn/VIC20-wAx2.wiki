@@ -1,3 +1,5 @@
+_This is the wiki for wAx2. For wAx1's wiki, please see https://github.com/Chysn/VIC20-wAx/wiki_
+
 ## Table of Contents
 
 * [About wAx](https://github.com/Chysn/VIC20-wax2/wiki/About-wAx)
