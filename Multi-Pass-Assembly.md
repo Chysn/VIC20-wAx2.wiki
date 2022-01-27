@@ -6,7 +6,7 @@ It's possible that, during the course of assembly, the forward reference table e
 
 * Resolve one or more forward references
 * Clear the symbol table
-* Use the special label by changing your operand to ->
+* Where possible, use the forward reference symbol by changing your operand to @&
 * Use a literal address
 
 ### Multi-Pass Assembly with BASIC
@@ -27,7 +27,7 @@ Such a BASIC program would look like this:
 135 PRINT "DONE!"
 ```
 
-After 12 iterations of the FOR/NEXT loop, the forward reference table is exceeded, and there's no place to store the 13th-25th references. So wAx increments the BASIC variable UR% (unresolved reference count). Line 130 checks for unresolved references and, if there are any, goes back for a second pass. On the second pass, the value of the label @F is now known, and the assembly may finish.
+After 12 iterations of the FOR/NEXT loop, the forward reference table is exceeded, and there's no place to store the 13th-25th references. So wAx increments the BASIC variable UR% (unresolved reference count). Line 130 checks for unresolved references and, if there are any, goes back for a second pass. On the second pass, the value of the symbol @F is now known, and the assembly may finish.
 
 You won't need to do this check for every program. If you're concerned about the number of forward references, you can check the symbol table after assembly. If the last line of the symbol table has a ? value, like this
 
