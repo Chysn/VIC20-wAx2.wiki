@@ -17,4 +17,4 @@ SYS 40960
 ## Notes
 
 * MEM CONFIG restarts the VIC-20 _and_ wAx
-* Regardless of the BASIC expansion configured, the remaining RAM will be available
+* Regardless of the BASIC expansion configured, the remaining RAM will be available to you
