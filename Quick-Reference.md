@@ -7,7 +7,7 @@
 ## Assemble at Address
 
 ```wax
-.A addr mne [operand]
+.A addr mne [operand] [;comment]
 .A addr "string"
 .A addr :nn [nn] [nn] [nn]
 .A addr %bbbbbbbb
