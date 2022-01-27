@@ -1,7 +1,7 @@
 To assemble instructions, enter
 
 ```wax
-.A addr mne [operand]
+.A addr mne [operand] [;comment]
 ```
 
 where _addr_ is a valid 16-bit hexadecimal address, _mne_ is a 6502 mnemonic, and _operand_ is a valid operand. A description of the 6502 instructions is beyond the scope of this document.
