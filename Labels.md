@@ -70,4 +70,4 @@ While symbols with other labels (@[0-9], @[A-Z], and @@) keep their values after
 .A;    etc...
 ```
 
-Note that you cannot define @& and use it as an operand in the same line of code. That's why, in this case, definition happens on separate lines.
+Note that you cannot define @& and use it as an operand in the same line of code. That's why, in this example, definition happens on separate lines.
