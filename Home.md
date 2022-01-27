@@ -9,7 +9,7 @@
     * [Arithmetic](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#arithmetic)
     * [Entering Data](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#entering-data)
     * [Advanced Assembler Topics](https://github.com/Chysn/VIC20-wAx2/wiki/6502-Assembler#advanced-assembler-topics)
-        * [Labels](https://github.com/Chysn/VIC20-wax2/wiki/Labels)
+        * [Symbols](https://github.com/Chysn/VIC20-wax2/wiki/Symbols)
         * [Symbol Table Manager](https://github.com/Chysn/VIC20-wax2/wiki/Symbol-Table-Manager)
         * [Multi-Pass Assembly](https://github.com/Chysn/VIC20-wax2/wiki/Multi-Pass-Assembly)
         * [Undocumented Instruction Support](https://github.com/Chysn/VIC20-wax2/wiki/Undocumented-Instruction-Support)
