@@ -16,9 +16,10 @@
 ## Symbol Management
 
 ```wax
-.* addr ; Set Command Pointer
-.@      ; Show symbol table
-.@-     ; Clear symbol table
+.* addr      ; Set Command Pointer
+.@           ; Show symbol table
+.@-          ; Clear symbol table
+.@name value ; Set symbol value (8- or 16-bit)
 ```
 
 ## Memory Display
