@@ -1,4 +1,4 @@
-The value of registers, processor status, stack pointer, and program counter after the last G or SYS may be viewed with:
+The value of registers, processor status, stack pointer, and program counter after the last Go or SYS may be viewed with with Register Editor:
 
 ```wax
 .R
