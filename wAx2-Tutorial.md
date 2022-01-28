@@ -1,4 +1,4 @@
-With most native VIC-20 machine language monitors, you're either running the monitor or you aren't. wAx, on the other hand, is a system of tools bound together by a common interface that runs as a BASIC extension. It integrates seamlessly into the VIC-20's native environment, provided a great deal of flexibility.
+With most native VIC-20 machine language monitors, you're either running the monitor or you're in BASIC. wAx isn't like that. wAx is a system of tools bound together by a common interface that runs as a BASIC extension. It integrates seamlessly into the VIC-20's native environment, providing a great deal of agility. It's a machine language monitor that works _with_ you.
 
 If you've used wAx before, there are some important changes in wAx2. If you've used other native VIC-20 assemblers, much will be familiar, but wAx does a lot of extra things. So whether you're a new wAx user, or are upgrading to wAx2, the following tutorial will get you up to speed.
 
