@@ -16,7 +16,11 @@ This is the Help Tool. It displays a list of all wAx tools. Each of these can be
 .R
 ```
 
-This shows the register display, and the cursor is now flashing after a period, the wAx prompt. Most tools will finish by showing some kind of prompt. This prompt is there for convenience. It doesn't mean that you're "in" wAx. You never left the VIC-20's BASIC environment. Now enter this:
+This shows the register display, and the cursor is now flashing after a period, the wAx prompt. Most tools will finish by showing some kind of prompt. This prompt is there for convenience. It doesn't mean that you're "in" wAx. You never left the VIC-20's BASIC environment.
+
+## Disassembly
+
+Now enter this:
 
 ```wax
 .D EABF
