@@ -70,16 +70,64 @@ All wAx commands can be used in BASIC programs. Dismiss the wAx prompt (with X o
 
 ```wax
 NEW
+10 .A 1900 INC $900F
+20 .A 1903 JMP $1900
+RUN
+
+READY.
+SYS 6400
+```
+
+The program doesn't do much. It just changes the screen color until you press STOP/RESTORE. This is a simple way to add assembly to BASIC. However, it might be too simple for all but the most trivial uses. Here's a somewhat more advanced example:
+
+
+```wax
+NEW
 10 S = 6400
 20 .A 'S   INC $900F
 30 .A * @@ LDA $A2
 40 .A *    BNE @@
 50 .A *    JMP 'S
 60 .D 'S *
+RUN
 ```wax
 
-Now SAVE this program to disk, SD card, or tape, and then RUN it. This program demonstrates a little of wAx's assembly features:
+This program demonstrates some more advanced assembly features:
 
 * On line 10, you're setting the BASIC variable S, which is to be the start address of the machine language code
-* On line 20, 'S tells wAx to insert the value of S as the assembly address
-* On line 30, 
+* On line 20, 'S tells wAx to insert the value of S as the assembly address after the A command
+* On line 30, the * is the "Command Pointer." It is replaced by the _next_ address after the last tool that has been executed. So it sort of behaves like the automated prompt in this construction. But * can be used in any wAx command (see line 60), so it's very useful
+* Also on line 30, @@ defines a symbol, whose name is @@ and whose value is the current address
+* On line 40, the @@ symbol now appears as an operand, creating a simple loop to the code on line 30
+* On line 50, the BASIC variable S makes another appearance, this time as a JMP operand, to go back to the beginning
+* Line 60 commands wAx to disassemble the code from the address in variable S to the Command Pointer, right after the JMP instruction
+
+You an go ahead and execute this code with SYS 6400 (or SYS S). Press STOP/RESTORE to exit it.
+
+And now, on line 10, change S = 6400 to S = 6450 and RUN it again. Combining wAx's advanced features allows you to relocate your code. wAx even makes the Command Pointer available to BASIC:
+
+```wax
+PRINT CP
+```
+
+You can use wAx in BASIC to automate assembly. This example generates an "unrolled loop":
+
+```wax
+NEW
+10 .* 1800
+20 .A * LDA #"!"
+30 FOR I = 1 TO 10
+40 .A * JSR $FFD2
+50 NEXT I
+60 .A * RTS
+RUN
+
+READY.
+.D 1800 *
+```
+
+Some new syntax to note:
+
+* In line 10, we're using * as a command to set the Command Pointer, to set the beginning of the code. Can you use **.* 'S**? Absolutely!
+* In line 20, we're using a character operand for LDA#. There are several ways to specify immediate operands in wAx
+
