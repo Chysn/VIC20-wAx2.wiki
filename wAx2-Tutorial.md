@@ -52,7 +52,7 @@ Once you press RETURN, wAx displays a new kind of prompt. It automatically gener
 .A 1807 DEY
 .A 1808 BNE $1804
 .A 180A RTS
-.A 180B {press RETURN}
+.A 180B {Press RETURN}
 ```
 
 At the .A 180B prompt, just press RETURN. You'll go back to the normal wAx prompt. Now execute this program with the Go Tool:
@@ -142,7 +142,7 @@ In addition to assembly, wAx has several additional ways to edit memory. Text ca
 .A 1807 RTS
 .A 1808 @T "HELLO, WORLD"
 .A 1814 :49 00
-.A 1816
+.A 1816 {Press RETURN}
 ```
 
 Also, note that we're using another symbol, this time @T. Here are some interesting things about this symbol usage:
@@ -161,7 +161,7 @@ wAx also has a binary editor, with one binary byte per line. You can use the Bin
 .A 0066 %10011001
 .A 0067 %01000010
 .A 0068 %00111100
-.A 0069
+.A 0069 {Press RETURN}
 .% 0061 0068
 ```
 
