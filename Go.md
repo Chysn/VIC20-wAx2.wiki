@@ -1,4 +1,4 @@
-To execute a subroutine, first set your memory conditions with the Memory Editor, and your register conditions with the Register Editor, then execute the subroutine with
+To execute a subroutine, first set your memory conditions with the Memory Editors, and your register conditions with the Register Tool, then execute the subroutine with the Go Tool:
 
 ```wax
 .G [addr]
@@ -14,16 +14,14 @@ If the code hits BRK instead of RTS, BRK will appear above the register display.
 .G
 ```
 
-**Note**: Use caution when using G when the subroutine returns with RTS. A proper return address may not be on the stack, and the result is undefined.
+**Note**: Use caution when using Go when the subroutine returns with RTS. A proper return address may not be on the stack, and the result is undefined.
 
-## Differences Between G and SYS
+## Differences Between Go and SYS
 
-G is designed to behave like you added a breakpoint to the RTS of a subroutine, without having to explicitly set the breakpoint. SYS behaves like SYS.
+Go is designed to behave like you added a breakpoint to the RTS of a subroutine, without having to explicitly set the breakpoint. SYS behaves like SYS.
 
-SYS allows a graceful exit, while G shows the register display.
+SYS allows a graceful exit, while Go shows the register display.
 
-G enables wAx's BRK trapping, while SYS has no impact on the state of the BRK trapping system.
+Go enables wAx's BRK trapping, while SYS has no impact on the state of the BRK trapping system.
 
-If you're generating unit tests with wAx in BASIC, you'll want to use SYS. If you want to immediately see the register and memory results of a subroutine, you may want to use G.
-
-SYS takes a decimal literal or variable address, while G takes a hexadecimal address literal.
+If you're generating unit tests with wAx in BASIC, you'll want to use SYS. If you want to immediately see the register and memory results of a subroutine, you may want to use Go.
