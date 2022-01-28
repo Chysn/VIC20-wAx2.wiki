@@ -34,7 +34,7 @@ How do you get out of wAx? Well, you were never "in" wAx to begin with, remember
 * Press DEL until the wAx prompt is gone
 * Press the CRSR Down key to go the next line
 * Press STOP/RESTORE
-* etc.
+* Press SHIFT/CLR
 
 ## Assembly
 
