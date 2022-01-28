@@ -6,7 +6,7 @@ $0003 and $0004 will be overwritten by most wAx operations to store *, the addre
 
 ## User Plug-In Vector: $0005-$0006 (optional)
 
-When you use the User Plug-In Tool, wAx executes the code specified by the vector $0005 and $0006. The plug-in can then use wAx's subroutines (or any other user-defined routines) to parse and act on parameters. The user plug-in is initialized when wAx is started. However, if you don't rely on a user plug-in, you can use these locations for your own purposes.
+When you use the User Plug-In Tool, wAx executes the code specified by the vector $0005 and $0006. The plug-in can then use wAx's API (or any other user-defined routines) to parse and act on parameters. The user plug-in is initialized when wAx is started. However, if you don't rely on a user plug-in, you can use these locations for your own purposes.
 
 ## Zeropage Temporary Workspace: $00a3-$00b2
 
