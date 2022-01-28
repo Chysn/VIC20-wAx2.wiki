@@ -1,10 +1,10 @@
-To view disassembly with 6502 "illegal" instructions, use
+To view disassembly with 6502 "illegal" instructions, use the Extended Disassembler Tool:
 
 ```wax
 .E [from] [to]
 ```
 
-where _from_ and _to_ are 16-bit hexadecimal addresses. Other than the display of undocumented instructions, the **,** tool behaves exactly like the **.** [disassembler tool](https://github.com/Chysn/VIC20-wax2/wiki/6502-Disassembler).
+where _from_ and _to_ are 16-bit hexadecimal addresses. Other than the display of undocumented instructions, the Extended Disassember Tool behaves exactly like the [Disassembler Tool](https://github.com/Chysn/VIC20-wax2/wiki/6502-Disassembler).
 
 These instructions may be entered into the assembler alongside the official 6502 instructions, with no special syntax.
 
@@ -12,7 +12,7 @@ These instructions may be entered into the assembler alongside the official 6502
 
 ## Supported Instructions
 
-The following illegal opcodes are supported by wAx. These are recognized by the assembler automatically, and they are disassembled when you use the **,** tool.
+The following illegal opcodes are supported by wAx. These are recognized by the assembler automatically, and they are disassembled when you use the Extended Disassembler Tool.
 
 * **ANC**
     * **$0b** ANC #immediate
