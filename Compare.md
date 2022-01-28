@@ -1,4 +1,4 @@
-To see the addresses of differences and similarities for two regions of memory, enter
+To see the addresses of differences and similarities for two regions of memory, use the Compare Tool:
 
 ```wax
 .C start1 end1 start2
