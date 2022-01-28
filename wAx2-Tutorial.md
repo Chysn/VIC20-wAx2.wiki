@@ -66,7 +66,7 @@ After returning from the program, wAx shows the register display, and a new wAx 
 ```wax
 .D 1800 180A
 ```
-Cursor up to address $1800, and change the line to LDA #$2B and press RETURN. Try executing the code again. You may edit your code directly from the disassembly. Comma is an alias for A, the Assemble Tool.
+Cursor up to address $1800, and change the line to LDA #$5C and press RETURN. You may edit your code directly from the disassembly, and comma is an alias for A, the Assemble Tool.
 
 ## BASIC Assembly
 
