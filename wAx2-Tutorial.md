@@ -27,7 +27,6 @@ You might recognize this bit of code as part of the VIC-20's interrupt handler. 
 ```wax
 .D 0073 008A
 ```
-
 How do you get out of wAx? Well, you were never "in" wAx to begin with, remember. But you can dismiss the wAx prompt in several ways:
 
 * Press X and then RETURN (the Exit Tool)
@@ -62,7 +61,12 @@ At the .A 180B prompt, just press RETURN. You'll go back to the normal wAx promp
 ****************
 ```
 
-After returning from the program, wAx shows the register display, and a new wAx prompt.
+After returning from the program, wAx shows the register display, and a new wAx prompt. Now disassemble your code:
+
+```wax
+.D 1800 180A
+```
+Cursor up to address $1800, and change the line to LDA #$2B and press RETURN. Try executing the code again. You may edit your code directly from the disassembly. Comma is an alias for A, the Assemble Tool.
 
 ## BASIC Assembly
 
