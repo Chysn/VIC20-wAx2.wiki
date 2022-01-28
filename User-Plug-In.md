@@ -1,4 +1,4 @@
-wAx has a vector to a user-defined plug-in program, which can be called with
+wAx has a vector to a user-defined plug-in program, which can be called with the User Plug-In Tool:
 
 ```wax
 .U [parameters]
@@ -18,7 +18,7 @@ The template will also appear when you install the plug-in with the Plug-In Mana
 
 ## User Plug-In Manager
 
-wAx has a selection of built-in user plug-ins. A menu may be accessed with
+wAx has a selection of built-in user plug-ins. A menu may be accessed with the Plug-In Manager:
 
 ```wax
 .P
