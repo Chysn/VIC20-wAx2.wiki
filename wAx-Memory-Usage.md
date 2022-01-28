@@ -22,4 +22,4 @@ wAx stores its breakpoint information here. You can overwrite this if you enter 
 
 ## Symbol Table: $02a2-$02ff (optional)
 
-wAx stores its symbol table (comprised of symbol names, symbol values, and unresolved forward reference data) here. If you do not use wAx's "somewhat symbolic" features (symbols in your code, symbol table initialization with @-), then wAx will leave this range untouched.
+wAx stores its symbol table (comprised of symbol names, symbol values, and unresolved forward reference data) here. If you do not use wAx's "somewhat symbolic" features (symbol definition or symbol table initialization), then wAx will leave this range untouched.
