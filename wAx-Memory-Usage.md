@@ -4,9 +4,9 @@ wAx's memory usage is generally unobtrusive and leaves most common storage optio
 
 $0003 and $0004 will be overwritten by most wAx operations to store *, the address of the next instruction or list operation. You can safely overwrite this within machine language programs, as the Command Pointer is usually set explicitly just before implicit use. Mostly, avoid writing to this area during execution of a BASIC program that uses wAx commands.
 
-## User Tool Vector: $0005-$0006 (optional)
+## User Plug-In Vector: $0005-$0006 (optional)
 
-When you use the User Plug-In Tool, wAx executes the code specified by the vector $0005 and $0006. The plug-in can then use wAx's subroutines (or any other user-defined routines) to parse and act on parameters. The user plug-in is initialized when wAx is started. However, if you don't rely on the user tool, you can use these locations for your own purposes.
+When you use the User Plug-In Tool, wAx executes the code specified by the vector $0005 and $0006. The plug-in can then use wAx's subroutines (or any other user-defined routines) to parse and act on parameters. The user plug-in is initialized when wAx is started. However, if you don't rely on the user plug-in, you can use these locations for your own purposes.
 
 ## Zeropage Temporary Workspace: $00a3-$00b2
 
