@@ -4,6 +4,7 @@ _This is the wiki for wAx2. For the original wAx's wiki, please see https://gith
 
 * [About wAx](https://github.com/Chysn/VIC20-wax2/wiki/About-wAx)
 * [About wAxpander](https://github.com/Chysn/VIC20-wAx2/wiki/About-wAxpander)
+* [wAx2 Tutorial](https://github.com/Chysn/VIC20-wAx2/wiki/wAx2-Tutorial)
 * [6502 Disassembler](https://github.com/Chysn/VIC20-wax2/wiki/6502-Disassembler)
 * [6502 Assembler](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler)
     * [Comments](https://github.com/Chysn/VIC20-wax2/wiki/6502-Assembler#comments)
