@@ -137,7 +137,7 @@ Some new syntax to note:
 
 ## Other Memory Editors
 
-In addition to assembly, wAx has several additional ways to edit memory. Text can be added with quotation marks, and hex values can be entered with :, and then up to four hex bytes:
+In addition to assembly, wAx has several additional ways to edit memory. Text can be added with quotation marks, and hex values can be entered with : and then up to four hex bytes:
 
 ```wax
 .A 1800 LDA #<@T
