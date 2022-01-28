@@ -6,7 +6,7 @@ wAx has a vector to a user-defined plug-in program, which can be called with the
 
 _parameters_ is user-defined, based on the plug-in's requirements.
 
-The vector to the plug-in is at memory locations $0005 and $0006. When wAx is initialized, this vector is pointed at either the Memory Configuration plug-in (for wAxpander), or the Plug-In Manager (see below).
+The vector to the plug-in is at memory locations $0005 and $0006. When wAx is initialized, this vector is pointed at either the Memory Configuration plug-in (for wAxpander), or the Relocate plug-in.
 
 A well-constructed wAx2 plug-in will show a usage template when you enter
 
