@@ -1,4 +1,4 @@
-To disassemble instructions, enter
+To disassemble instructions, use the Disassembler Tool:
 
 ```wax
 .D [from] [to]
