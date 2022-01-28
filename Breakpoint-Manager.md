@@ -1,6 +1,6 @@
 ## Setting the Breakpoint
 
-To set the breakpoint, use
+To set the breakpoint, use the Breakpoint Manager Tool:
 
 ```wax
 .B addr
