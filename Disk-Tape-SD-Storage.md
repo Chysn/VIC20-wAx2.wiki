@@ -1,6 +1,6 @@
 ## Memory Save
 
-To save a range of memory to disk, tape, or SD, use:
+To save a range of memory to disk, tape, or SD, use the Save Tool:
 
 ```wax
 .S start end+1 ["filename"]
@@ -14,13 +14,13 @@ The addresses are starting and ending addresses of a memory range. wAx will save
 
 ## Memory Load
 
-To load from disk, tape, or SD to memory, use:
+To load from disk, tape, or SD to memory, use the Load Tool:
 
 ```wax
 .L ["filename"]
 ```
 
-Where _filename_ is a quoted string of up to 19 characters in length. The _filename_ may be omitted if you are loading from tape. In this case, the next program on tape will be loaded.
+where _filename_ is a quoted string of up to 19 characters in length. The _filename_ may be omitted if you are loading from tape. In this case, the next program on tape will be loaded.
 
 The specified program will be loaded into memory using the program's two-byte header. After the load is complete, the start and end addresses of the program will be displayed, formatted as a Disassemble command.
 
@@ -28,7 +28,7 @@ The specified program will be loaded into memory using the program's two-byte he
 
 ## File Listing
 
-If the current device is a disk drive or SD card reader, you may obtain a file listing with:
+If the current device is a disk drive or SD card reader, you may obtain a file listing with the File Listing Tool:
 
 ```wax
 .F
