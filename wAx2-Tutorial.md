@@ -22,7 +22,7 @@ This shows the register display, and the cursor is now flashing after a period, 
 .D EABF
 ```
 
-You might recognize this bit of code as part of the VIC-20's interrupt handler. You'll notice that, in addition to the wAx prompt, the cursor is flashing over the D command. D with only a starting address will display 16 lines of code and then pause. Now press RETURN. You'll see _the next_ 16 lines of code. Press D again, and hold down the SHIFT key once the code starts rolling. The disassembly will continue until you release SHIFT. You may also disassemble a range of code:
+You might recognize this bit of code as part of the VIC-20's interrupt handler. You'll notice that, in addition to the wAx prompt, the cursor is flashing over the D command. Invoking D with only a starting address will display 16 lines of code and then pause. Press RETURN. You'll see _the next_ 16 lines of code. Press RETURN again, and hold down the SHIFT key once the code starts rolling. The disassembly will continue until you release SHIFT. You may also disassemble a range of code:
 
 ```wax
 .D 0073 008A
