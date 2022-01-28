@@ -44,7 +44,7 @@ wAx supports both explicit and implicit syntax for accumulator mode instructions
 
 ## Arithmetic
 
-wAx allows you to apply simple arithmetic to address operands by placing + or - after the operand. The range is a hexadecimal value between -F and +F. For example:
+wAx allows you to apply simple arithmetic to address operands by placing + or - after the operand, followed by a hexadecimal digit. The range is -F to +F. For example:
 
 ```wax
 .A 1800 STA $9000+5
