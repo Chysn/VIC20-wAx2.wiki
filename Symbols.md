@@ -1,4 +1,4 @@
-wAx is a "somewhat symbolic assembler." Values can be represented as single-character symbols prefixed with the @ sigil. _A symbol name may be a digit (0-9), a letter (A-Z), or an @ sign. There's also a special symbols, @&, which is always a forward reference (see Forward Reference Symbol, below).
+wAx is a "somewhat symbolic assembler." Values can be represented as single-character symbols prefixed with the @ sigil. _A symbol name may be a digit (0-9), a letter (A-Z), or an @ sign. There's also a special symbols, @&, which is always a forward reference (see Forward Reference Symbol, below)._
 
 ```wax
 10 .A 1800 LDA #"J"
