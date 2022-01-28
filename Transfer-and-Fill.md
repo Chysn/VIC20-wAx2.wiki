@@ -1,6 +1,6 @@
 ## Transfer
 
-To copy a block of memory from one location to another, use the & tool:
+To copy a block of memory from one location to another, use the Transfer Tool:
 
 ```
 .T start end target
