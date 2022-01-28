@@ -30,7 +30,7 @@ Symbols can be used before they are assigned to an address (called a "forward re
 
 ## High and Low Bytes
 
-For instructions that require one-byte operands (immediate, zeropage, and X/Y indirect instructions), you may specify the high or low byte of a symbol's value by placing > or <, respectively, immediately before it:
+For instructions that require one-byte operands (immediate, zeropage, and X/Y indirect instructions), you may specify the high or low byte of a symbol's value by placing > or <, respectively, immediately before the symbol:
 
 ```wax
 10 .@- ; CLEAR SYMBOL TABLE
