@@ -24,6 +24,8 @@ To see a text display listing with 12 bytes per line, use the Interpret Tool:
 .I [from] [to]
 ```
 
+where _from_ and _to_ are valid 16-bit hexadecimal addressed. If no address is provided, the hex display will continue at the Command Pointer address.
+
 wAx will display memory as text, 12 bytes per line. If no _to_ is provided, 16 lines will be displayed. You can display more by pressing RETURN.
 
 If you hold down SHIFT while the text display is listing, the text display will continue to run until you release SHIFT (or disengage SHIFT LOCK).
