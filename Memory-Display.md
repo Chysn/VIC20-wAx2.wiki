@@ -1,6 +1,6 @@
 ## Hex Display
 
-To see a hex display listing, enter
+To see a hex display listing, use the Hex Tool:
 
 ```wax
 .M [from] [to]
@@ -18,7 +18,7 @@ You may cursor up to a hex display line and change one or more of the values, an
 
 ## Text Display
 
-To see a text display listing with 12 bytes per line, enter
+To see a text display listing with 12 bytes per line, use the Interpret Tool:
 
 ```wax
 .I [from] [to]
@@ -34,7 +34,7 @@ You may cursor up to a text display line and change one or more of the character
 
 ## Binary Display
 
-To see a binary display listing with one byte per line, enter
+To see a binary display listing with one byte per line, use the Binary Tool:
 
 ```wax
 .% [from] [to]
