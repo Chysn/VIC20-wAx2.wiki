@@ -8,7 +8,7 @@ To edit memory locations as hexadecimal values, use
 .A addr :nn [nn] [nn] [nn] [nn] [nn] [nn] [nn]
 ```
 
-Where _addr_ is a valid 16-bit hexadecimal address, and each _nn_ is a valid 8-bit hexadecimal number. You may enter up to eight values on each line.
+where _addr_ is a valid 16-bit hexadecimal address, and each _nn_ is a valid 8-bit hexadecimal number. You may enter up to eight values on each line.
 
 wAx will update the memory at the specified address. If the values were updated in direct mode, wAx will provide a prompt for the next address after the value list. You may enter additional values, or press RETURN. At each prompt, you may choose Hex Editor or Text Editor.
 
@@ -20,7 +20,7 @@ To edit memory locations as a string, use
 .A addr "string"
 ```
 
-Where _addr_ is a valid 16-bit hexadecimal address, and _string_ is a PETSCII string up to sixteen characters in length, between double quotes.
+W=where _addr_ is a valid 16-bit hexadecimal address, and _string_ is a PETSCII string up to sixteen characters in length, between double quotes.
 
 wAx will update the memory at the specified address. If the string was updated in direct mode, wAx will provide a prompt for the next address after the end of the string. You may enter additional values, or press RETURN. At each prompt, you may choose Hex Editor or Text Editor.
 
@@ -56,4 +56,4 @@ To edit a memory location as a binary number, use
 .A addr %bbbbbbbb
 ```
 
-Where _addr_ is a valid 16-bit hexadecimal address, and each _b_ is a bit value 0 or 1.
+where _addr_ is a valid 16-bit hexadecimal address, and each _b_ is a bit value 0 or 1.
