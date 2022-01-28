@@ -140,8 +140,9 @@ In addition to assembly, wAx has several additional ways to edit memory. Text ca
 .A 1802 LDY #>@T
 .A 1804 JSR $CB1E
 .A 1807 RTS
-.A 1808 @T "HELLO, WORLD!"
-.A 1815 :00
+.A 1808 @T "HELLO, WORLD"
+.A 1814 :49 00
+.A 1816
 ```
 
 Also, note that we're using another symbol, this time @T. Here are some interesting things about this symbol usage:
