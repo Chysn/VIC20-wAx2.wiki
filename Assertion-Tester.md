@@ -1,4 +1,4 @@
-To test memory-based assertions, use
+To test memory-based assertions, use the Assertion Tester Tool:
 
 ```wax
 .= addr nn [nn] [nn] [nn] [nn] [nn] [nn] [nn]
