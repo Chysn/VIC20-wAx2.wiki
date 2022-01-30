@@ -10,7 +10,7 @@ If any of the bytes does not match the byte at the corresponding address, the = 
 
 The Assertion Tester can be used to generate unit tests in BASIC programs.
 
-## Quick Display
+## Quick Peek
 
 To show two values at an address, use the Assertion Tester Tool with only an address:
 
