@@ -11,16 +11,14 @@ See Appendix C: [Supported "Illegal" Instructions](https://github.com/Chysn/VIC2
 These instructions may be entered into the assembler alongside the official 6502 instructions, with no special syntax:
 
 ```wax
-.A 1800 LDY #$42
-.A 1802 STY $FA
-.A 1804 LAX $FA
-.A 1806 BRK
-.A 1807
+.A 1800 LAX $EC81
+.A 1803 BRK
+.A 1804
 SYS 6144
 
 BRK
 --A--X--Y--P--S--PC--
-.;42 42 42 30 F4 1808
+.;42 42 00 30 F4 1808
 ```
 
 [See here for information about these instructions](http://hitmen.c02.at/files/docs/c64/NoMoreSecrets-NMOS6510UnintendedOpcodes-20162412.pdf) (PDF)
