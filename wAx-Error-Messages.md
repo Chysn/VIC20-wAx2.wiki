@@ -29,12 +29,12 @@ Example
 
 ## ?CAN'T RESOLVE ERROR
 
-The Can't Resolve Error indicates that a forward definition cannot be resolved. The instruction at the forward definition address is either an illegal or immediate mode instruction. Usually this error won't happen unless the code has been changed between the forward definition and the attempted resolution.
+The Can't Resolve Error indicates that a forward definition cannot be resolved. The instruction at the forward definition address is either an illegal, implied, or accumulator mode instruction. Usually this error won't happen unless the code has been changed between the forward definition and the attempted resolution.
 
 ```wax
 Example
 .A 1800 JSR @D
-.A 1800 INY
+.A 1800 INY ; NOTE ADDRESS
 .A 1801 @D
 ```
 
