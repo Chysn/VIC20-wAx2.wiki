@@ -11,7 +11,7 @@ See Appendix C: [Supported "Illegal" Instructions](https://github.com/Chysn/VIC2
 These instructions may be entered into the assembler alongside the official 6502 instructions, with no special syntax:
 
 ```wax
-.A 1800 LAX $EC81
+.A 1800 LAX $EC81 ; LOAD A AND X
 .A 1803 BRK
 .A 1804
 SYS 6144
