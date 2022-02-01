@@ -17,7 +17,7 @@ These instructions may be entered into the assembler alongside the official 6502
 SYS 6144
 
 BRK
---A--X--Y--P--S--PC--
+  A--X--Y--P--S--PC--
 .;42 42 00 30 F4 1808
 ```
 
