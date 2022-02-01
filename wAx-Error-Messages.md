@@ -34,7 +34,7 @@ The Can't Resolve Error indicates that a forward definition cannot be resolved. 
 ```wax
 Example
 .A 1800 JSR @D
-.A 1800 INY ; NOTE ADDRESS
+.A 1800 INY    ; NOTE ADDRESS
 .A 1801 @D
 ```
 
