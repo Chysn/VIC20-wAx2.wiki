@@ -1,18 +1,18 @@
-* **Addr2CP**         $A027 _Address to Command Pointer_
-* **Buff2Byte**       $A003 _Read Hex Byte from Input to A_
-* **CharGet**         $A006 _Read Character from Input to A_
-* **CharOut**         $A009 _Add Character in A to Output_
-* **DirectMode**      $A030 _Set Z If Direct Mode_
-* **Hex**             $A00C _Add Hex Byte in A to Output_
-* **IncAddr**         $A00F _Address Value to A, Increment Address_
-* **IncCP**           $A012 _Increment Command Pointer_
-* **Install**         $A000 _Start wAx_
-* **Lookup**          $A015 _Lookup 6502 Instruction_
-* **NextList**        $A02D _List-Type Endpoint_
-* **PrintBuff**       $A018 _Flush Output Buffer to Screen_
-* **PrintStr**        $A02A _Print String at A,Y_
-* **ResetIn**         $A01B _Reset Input Buffer Index_
-* **ResetOut**        $A01E _Reset Output Buffer Index_
-* **ShowAddr**        $A021 _Add Address to Output_
-* **ShowCP**          $A024 _Add Command Pointer to Output_
-* **SizeOf**          $A033 _Return Size of 6502 Opcode A in X_
+* **Addr2CP** _Address to Command Pointer_ $A027
+* **Buff2Byte** _Read Hex Byte from Input to A_ $A003
+* **CharGet** _Read Character from Input to A_ $A006
+* **CharOut** _Add Character in A to Output_ $A009
+* **DirectMode** _Set Z If Direct Mode_ $A030
+* **Hex** _Add Hex Byte in A to Output_ $A00C
+* **IncAddr** _Address Value to A, Increment Address_ $A00F
+* **IncCP** _Increment Command Pointer_ $A012
+* **Install** _Start wAx_ $A000
+* **Lookup** _Lookup 6502 Instruction_ $A015
+* **NextList** _List-Type Endpoint_ $A02D
+* **PrintBuff** _Flush Output Buffer to Screen_ $A018
+* **PrintStr** _Print String at A,Y_ $A02A
+* **ResetIn** _Reset Input Buffer Index_ $A01B
+* **ResetOut** _Reset Output Buffer Index_ $A01E
+* **ShowAddr** _Add Address to Output_ $A021
+* **ShowCP** _Add Command Pointer to Output_ $A024
+* **SizeOf** _Return Size of 6502 Opcode A in X_ $A033
