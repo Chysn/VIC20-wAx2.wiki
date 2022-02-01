@@ -115,7 +115,7 @@ Call Address: JMP $A02D
 
 Affected Registers: N/A
 
-Description: NextList is not a subroutine, it is an endpoint for List-type plug-ins. When the plug-in has finished processing the output for a list item, jump to NextList to allow wAx's list system to handle the next address.
+Description: NextList is not a subroutine, it is an endpoint for List-type plug-ins. When the plug-in has finished processing the output for a list item, jump to NextList to allow wAx's list system to handle the next address. Contrast this with Normal-type plug-ins that end with RTS.
 
 ## PrintBuff
 
