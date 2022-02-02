@@ -1,11 +1,11 @@
 _**Note:** wAx is located in Block 5 ($A000) for the wAxpander cartridge, but may alternately be located in Block 3 ($6000). For Block 3 versions of wAx, the call addresses start at $6000 instead of $A000._
 
 * **Addr2CP** _Address to Command Pointer_ $A027
-* **Buff2Byte** _Read Hex Byte from Input to A_ $A003
 * **CharGet** _Read Character from Input to A_ $A006
 * **CharOut** _Add Character in A to Output_ $A009
 * **DirectMode** _Set Z If Direct Mode_ $A030
-* **Hex** _Add Hex Byte in A to Output_ $A00C
+* **HexGet** _Read Hex Byte from Input to A_ $A003
+* **HexOut** _Add Hex Byte in A to Output_ $A00C
 * **IncAddr** _Address Value to A, Increment Address_ $A00F
 * **IncCP** _Increment Command Pointer_ $A012
 * **Install** _Start wAx_ $A000
