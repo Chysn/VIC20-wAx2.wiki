@@ -1,3 +1,5 @@
+_**Note:** wAx is located in Block 5 ($A000) for the wAxpander cartridge, but may also be located in Block 3 ($6000). For Block 3 versions of wAx, the call addresses start at $6000 instead of $A000._
+
 * **Addr2CP** _Address to Command Pointer_ $A027
 * **Buff2Byte** _Read Hex Byte from Input to A_ $A003
 * **CharGet** _Read Character from Input to A_ $A006
