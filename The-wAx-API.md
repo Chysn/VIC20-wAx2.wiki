@@ -1,5 +1,7 @@
 The following subroutines will be useful in the development of user plug-ins.
 
+_**Note** wAx is located in Block 5 ($A000) for the wAxpander cartridge, but may also be located in Block 3 (000). For Block 3 versions of wAx, the call addresses start at 000 instead of $A000._
+
 ## Addr2CP
 
 _Copy Working Address to Command Pointer_
