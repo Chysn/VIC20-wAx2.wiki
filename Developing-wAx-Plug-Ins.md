@@ -71,3 +71,15 @@ READY.
 
 When a plug-in is invoked, the wAx API makes an input buffer available. Since nearly all monitor tools require at least a starting 16-bit address, wAx processes the address automatically and places it in the working address. Many plug-ins start by checking for a valid address, which is what the above example does.
 
+The wAx API provides subroutines to get two types of parameters: characters and hexadecimal bytes. Note that wAx does not care about spaces (unless they're inside quotation marks), so you typically don't need to handle spaces when getting parameters. These invocations are the same, as far as wAx is concerned:
+
+```wax
+.U 1234
+.U 12 34
+.U 1 2 3 4
+```
+
+However, you may wish to differentiate between addresses and hex bytes in documentation, where it makes sense.
+
+You may get the next character with the **CharGet** routine:
+
