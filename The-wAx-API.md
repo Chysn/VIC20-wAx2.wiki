@@ -12,16 +12,6 @@ Affected Registers: Accumulator
 
 Description: Copies the Working Address, which is usually the current address for a wAx process, to the Command Pointer, which indicates the _next_ default address.
 
-## Buff2Byte
-
-_Get hexadecimal byte from input_
-
-Call Address: $A003
-
-Affected Registers: Accumulator, X
-
-Description: If the next two non-space characters in the input buffer represent a valid hexadecimal byte, the value is returned in the Accumulator and the Carry flag is set. Otherwise, the carry flag is clear.
-
 ## CharGet
 
 _Get character from input_
@@ -57,7 +47,17 @@ Description: Sets the Zero flag if the plug-in is currently running in direct mo
    BNE @B ; RUNNING BASIC
 ```
 
-## Hex
+## HexGet
+
+_Get hexadecimal byte from input_
+
+Call Address: $A003
+
+Affected Registers: Accumulator, X
+
+Description: If the next two non-space characters in the input buffer represent a valid hexadecimal byte, the value is returned in the Accumulator and the Carry flag is set. Otherwise, the carry flag is clear.
+
+## HexOut
 
 _Add hexadecimal byte to the output buffer_
 
