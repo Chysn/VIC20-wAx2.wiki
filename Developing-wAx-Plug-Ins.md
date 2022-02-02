@@ -11,13 +11,13 @@ When you start designing your plug-in, you'll want to consider which of the two 
 The basic outline of a wAx user plug-in is this:
 
 ```wax
-@A:    JMP @S
-       : NORMAL | LIST     ; Bit 7 set is List, otherwise Normal
-       "TEMPLATE"          ; Usually a one-line reminder of parameters, but can be up to 255 characters
-       : $00               ; The template string is $00-terminated
-start: ; The plug-in does something
-       RTS | JMP NextList  ; Normal-type plug-ins RTS, which will generate a wAx prompt
-                           ; List-type plug-ins jump to the list item endpoint to handle the next item
+@A JMP @S
+   : NORMAL | LIST     ; Bit 7 set is List, otherwise Normal
+   "TEMPLATE"          ; Usually a one-line reminder of parameters, but can be up to 255 characters
+   : 00                ; The template string is $00-terminated
+@S ; The plug-in does something
+   RTS | JMP NextList  ; Normal-type plug-ins RTS, which will generate a wAx prompt
+                       ; List-type plug-ins jump to the list item endpoint to handle the next item
 ```
 
 The rest of this chapter will deal with "The plug-in does something," but first note that plug-ins are installed with the Plug-In Manager tool, using the address of the plug-in:
@@ -35,3 +35,6 @@ The plug-in is invoked with .U, followed by any parameters it expects. The user 
 
 If you use the P command by itself, you'll see the current plug-in's address, the plug-in type, and the template. U? only shows the template.
 
+## Getting Parameters
+
+When a plug-in is invoked, the wAx API makes an input buffer available. Since nearly all monitor tools require at least a starting 16-bit address, wAx processes the address automatically and places it in the working address. 
