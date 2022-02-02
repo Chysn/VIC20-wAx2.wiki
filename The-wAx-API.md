@@ -107,6 +107,23 @@ Description: Looks up a 6502 instruction with the opcode in the Accumulator. The
 
 You may include "illegal" opcodes in the lookup by setting zeropage location $AF to value $2C in preparation for the call.
 
+```wax
+Lookup Addressing Mode Table (In Accumulator)
+INDIRECT    = $10               ; e.g., JMP ($0306)
+INDIRECT_X  = $20               ; e.g., STA ($1E,X)
+INDIRECT_Y  = $30               ; e.g., CMP ($55),Y
+ABSOLUTE    = $40               ; e.g., JSR $FFD2
+ABSOLUTE_X  = $50               ; e.g., STA $1E00,X
+ABSOLUTE_Y  = $60               ; e.g., LDA $8000,Y
+ZEROPAGE    = $70               ; e.g., BIT $A2
+ZEROPAGE_X  = $80               ; e.g., CMP $00,X
+ZEROPAGE_Y  = $90               ; e.g., LDX $FA,Y
+IMMEDIATE   = $a0               ; e.g., LDA #$2D
+IMPLIED     = $b0               ; e.g., INY
+RELATIVE    = $c0               ; e.g., BCC $181E
+ACCUM       = $d0               ; e.g., ROR A
+```
+
 ## NextList
 
 _Handle next list item_
