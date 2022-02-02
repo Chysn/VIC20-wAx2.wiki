@@ -23,7 +23,7 @@ The basic outline of a wAx user plug-in is this:
 The rest of this chapter will deal with "The plug-in does something," but first note that plug-ins are installed with the Plug-In Manager tool, using the address of the plug-in:
 
 ```wax
-.P [addr] ; The addr above
+.P [addr] ; The value of @A above
 ```
 
 The plug-in is invoked with .U, followed by any parameters it expects. The user may view the template text in two ways:
@@ -35,6 +35,39 @@ The plug-in is invoked with .U, followed by any parameters it expects. The user 
 
 If you use the P command by itself, you'll see the current plug-in's address, the plug-in type, and the template. U? only shows the template.
 
+## A Short Example
+
+```wax
+.A 1800 JMP @S
+        :00           ; Normal-type
+        "ADDR"        ; Template: a required address
+        :00           ; ,,
+@S      BCC @E        ; Carry clear means no valid 16-bit address was provided
+        JSR $A01E     ; ResetOut
+        JSR $A00F     ; IncAddr
+        JSR $A00C     ; HexOut
+        JSR $A018     ; PrintBuff
+        RTS           ; Return to wAx prompt
+@E      JMP $CF08     ; ?Syntax Error, and return to BASIC
+```
+
+Install the plug-in with the Plug-In Manager, then try a few invocations:
+
+```wax
+.P 1800
+ADDR
+.U?
+ADDR
+.U C000
+78
+.U
+
+?SYNTAX 
+ ERROR
+READY.
+```
+
 ## Getting Parameters
 
-When a plug-in is invoked, the wAx API makes an input buffer available. Since nearly all monitor tools require at least a starting 16-bit address, wAx processes the address automatically and places it in the working address. 
+When a plug-in is invoked, the wAx API makes an input buffer available. Since nearly all monitor tools require at least a starting 16-bit address, wAx processes the address automatically and places it in the working address. Many plug-ins start by checking for a valid address, which is what the above example does.
+
