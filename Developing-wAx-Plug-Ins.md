@@ -54,13 +54,13 @@ If you use the P command by itself, you'll see the current plug-in's address, th
 Install the plug-in with the Plug-In Manager, then try a few invocations:
 
 ```wax
-.P 1800
-ADDR
-.U?
-ADDR
-.U C000
-78
-.U
+.P 1800 ; Install plug-in
+ADDR    ; Shows the template after installation
+.U?     ; Shows the template with help request
+ADDR    ; ,,
+.U C000 ; Provides a working address
+78      ; Gets the value, converts it to hex, displays it
+.U      ; No address provided, so error out
 
 ?SYNTAX 
  ERROR
