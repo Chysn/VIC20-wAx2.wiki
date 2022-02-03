@@ -17,4 +17,4 @@ Jason
 
 I would like to thank everybody who has supported the development of wAx, especially Michael Kircher, who has helped in too may ways to enumerate. But especially, I owe him debts of gratitude for teaching me about I/O operations, pushing me to perfect stack handling, and contributing to the plug-in environment with his relocation code and "knapsack" debugging ideas, and many other things.
 
-Thanks also to Max Miliano for inventing the _JollyCart_ PCB that powers wAxpander. Max helped me finally realize my goals of expanding wAx as a development and debugging platform. Grazie amico!
+Thanks also to Max Miliano for inventing the _JollyCart_ PCB that powers wAxpander. Max helped me finally realize my goals of expanding wAx as a development and debugging platform, while allowing me to bring it to you at a reasonable price. Grazie amico!
