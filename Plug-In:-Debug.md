@@ -25,7 +25,7 @@ It might be difficult to understand the utility of this, so here's a concrete ex
 .A 1802 TYA
 .A 1803 JSR $FFD2
 .A 1806 INY
-.A 1807 CMP #"Z"
+.A 1807 CPY #"Z"+1
 .A 1809 BNE $1802
 .A 180B RTS
 .A 180C {RETURN}
