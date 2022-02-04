@@ -34,3 +34,12 @@ You may install other plug-ins by providing the plug-in's address:
 ```
 
 Where _addr_ is a 16-bit hexadecimal address.
+
+## Included Plug-Ins
+
+* [Relocate](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-Relocate) - Update addresses to move code to a new range
+* [Debug](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-Debug) - Stop code for inspection and continue running
+* [ML to BASIC](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-ML-to-BASIC) - Generate BASIC loaders or unit tests for wAx
+* [Character Helper](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-Character-Helper) - Design custom characters and store them in memory
+* [wAxScore Music](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-wAxScore) - Generate music data in wAxScore format
+* [wAxfer](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-wAxfer) - High-speed Bluetooth transfer from PC to VIC-20
