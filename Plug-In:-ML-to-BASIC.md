@@ -26,7 +26,7 @@ Enter the following machine language program:
 .A 1EF0 LDA #<@&
 .A 1EF2 LDY #>@&
 .A 1EF4 JMP $CB1E
-.A 1EF7 "HELLO"
+.A 1EF7 @& "HELLO"
 .A 1EFC :00
 .A 1EFD {RETURN}
 .G 1EF0
