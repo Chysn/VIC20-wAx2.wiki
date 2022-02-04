@@ -1,7 +1,7 @@
 BASIC variables may be inserted into any wAx command, by prefixing the variable name with ` in the command. This feature is subject to the following restrictions:
 
-* Only single-letter variable names are supported (like V, but not V2)
-* Only floating-point numerical variables are supported (like V, but not V% or V$)
+* Only single-letter variable names are supported (like V, but not V2 nor VA)
+* Only floating-point numerical variables are supported (like V, but not V% nor V$)
 * Values less than 0 or more than 65535 will result in an ?ILLEGAL QUANTITY error
 
 Values from 0-255 are converted to one-byte hex values ($00 - $FF). Values from 256-65535 are converted to two-byte values ($0100 - $FFFF).
