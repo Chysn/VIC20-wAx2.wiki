@@ -60,6 +60,6 @@ At this point, look at the original code with **.D 1800 180B**. Look at $1806 JM
 
 When this code is jumped to from $1806, it hit the BRK. Program execution pauses, and you may examine registers, code, memory locations, etc. And then, you may resume the program with .G (with no address). Execution starts again from $03F1, and the JMP $1809 brings execution right back to your code. Try this out by entering .G, and watching A and Y increment, and seeing the output from JSR $FFD2 one letter at a time.
 
-When the program finally hits the RTS after incrementing past Z, the BRK indicator will be absent, and the program will be done.
+When the program finally hits the RTS after displaying Z, the BRK indicator will be absent, and the program will be done.
 
 Once you have the information you need from watching the step-by-step iteration, put your program back together with .U with no address.
