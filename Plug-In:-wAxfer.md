@@ -13,6 +13,8 @@ Usage
 .U addr ; PRG mode with Override
 ```
 
+were _addr_ is a valid 16-bit hexadecimal address.
+
 Invocation of wAxfer starts the wAxfer IRQ process and starts listening for data on the user port. When data is received, it can be handled in four ways, depending on the option used
 
 * Terminal mode adds incoming data to the keyboard buffer
