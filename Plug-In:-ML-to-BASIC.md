@@ -5,10 +5,10 @@ Installation
 .P "ML"
 
 Usage
-.U from to+1 [R/H/T]
+.U start end+1 [R/H/T]
 ```
 
-where _from_ is the start address, _to_ is the end address, and R, H, and T are options.
+where _start_ is the start address, _end_ is the end address, and R, H, and T are options.
 
 If R is specified after the end address, uses the relocatable syntax. Otherwise, uses absolute addresses.
 
