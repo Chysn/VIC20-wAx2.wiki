@@ -3,10 +3,10 @@
 To save a range of memory to disk, tape, or SD, use the Save Tool:
 
 ```wax
-.S start end+1 ["filename"]
+.S from to+1 ["filename"]
 ```
 
-where _start_ and _end_ are valid 16-bit hexadecimal addresses, and _filename_ is a quoted string of up to 12 characters in length. The _filename_ may be omitted if you are saving to tape.
+where _from_ and _to_ are valid 16-bit hexadecimal addresses, and _filename_ is a quoted string of up to 12 characters in length. The _filename_ may be omitted if you are saving to tape.
 
 The addresses are starting and ending addresses of a memory range. wAx will save the specified memory range to the last-used storage device number. Note that the end address should be the location _after_ the last location you want to save.
 
