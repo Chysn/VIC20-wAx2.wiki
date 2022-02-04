@@ -54,7 +54,7 @@ STOP/RESTORE   ; Disable wAx BRK trapping
 ## Disk/Tape/SD Storage
 
 ```wax
-.S start end+1 ["filename"] ; Save
+.S from to+1 ["filename"]   ; Save
 .L ["filename"]             ; Load
 .F                          ; Show all files
 .F ["partial filename"]     ; Show selected files
@@ -64,14 +64,14 @@ STOP/RESTORE   ; Disable wAx BRK trapping
 ## Transfer and Pattern Fill
 
 ```wax
-.T start end target  ; Copy
-.A start "pattern"   ; Pattern Fill
-.T start end *       ; ,,
+.T from to target    ; Copy
+.A from "pattern"    ; Pattern Fill
+.T from to *         ; ,,
 ```
 
 ## Compare
 ```
-.T [start1] [end1] [start2]
+.T [from-1] [to-1] [from-2]
 ```
 
 ## Search
