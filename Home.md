@@ -36,7 +36,7 @@ _This is the wiki for wAx2. For the original wAx's wiki, please see https://gith
 * [Assertion Tester](https://github.com/Chysn/VIC20-wax2/wiki/Assertion-Tester)
 * [Numeric Conversion](https://github.com/Chysn/VIC20-wax2/wiki/Numeric-Conversion)
 * [User Tool](https://github.com/Chysn/VIC20-wax2/wiki/User-Plug-In)
-* [Change BASIC Stage](https://github.com/Chysn/VIC20-wax2/wiki/Change-BASIC-Stage)
+* [BASIC Stage Manager](https://github.com/Chysn/VIC20-wAx2/wiki/BASIC-Stage-Manager)
 
 ## Appendices
 
