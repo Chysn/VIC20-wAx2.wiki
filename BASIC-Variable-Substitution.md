@@ -4,7 +4,7 @@ BASIC variables may be inserted into any wAx command, by prefixing the variable 
 * Only floating-point numerical variables are supported (like V, but not V% nor V$)
 * Values less than 0 or more than 65535 will result in an ?ILLEGAL QUANTITY error
 
-Values from 0-255 are converted to one-byte hex values ($00 - $FF). Values from 256-65535 are converted to two-byte values ($0100 - $FFFF).
+Values from 0-255 are substituted as **one-byte hex values** ($00 - $FF). Values from 256-65535 are substituted as **two-byte hex values** ($0100 - $FFFF).
 
 Here are some examples of variable substitution, in BASIC programs and direct mode:
 
