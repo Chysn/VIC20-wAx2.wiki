@@ -14,7 +14,7 @@ where _addr_ is a valid 16-bit hexadecimal address. If only the address is speci
 ```wax
 Key Bindings for Recording
 
-Notes        2 3   5 6 7
+Notes     2 3   5 6 7
          Q W E R T Y U I
          c d e f g a b c'
 Rests    SPACE BAR
@@ -61,7 +61,7 @@ A low nybble value of $f indicates that the high nybble contains an effect.It is
    * $4    Legato Off - IMPLEMENTED HERE
    * $5    Crescendo (volume ++)
    * $6    Decrescendo (volume --)
-   * $7    Accellerando (tempo ++)
+   * $7    Accelerando (tempo ++)
    * $8    Ritardando (tempo --)
    * $9-$f User effects
  
