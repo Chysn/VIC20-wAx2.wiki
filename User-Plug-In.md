@@ -37,7 +37,7 @@ You may install other plug-ins by providing the plug-in's address:
 .P [addr]
 ```
 
-Where _addr_ is a 16-bit hexadecimal address.
+Where _addr_ is a 16-bit hexadecimal address. (See here)[https://github.com/Chysn/VIC20-wAx2/wiki/Developing-wAx-Plug-Ins] for information about developing your own plug-ins.
 
 ## Included Plug-Ins
 
