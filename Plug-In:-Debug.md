@@ -54,7 +54,7 @@ At this point, look at the original code with **.D 1800 180B**. Look at $1806 JM
 ., 03EF BRK
 ., 03F0 NOP
 ., 03F1 INY
-., 03F2 CMP #$5A
+., 03F2 CPY #$5B
 ., 03F4 JMP $1809
 ```
 
