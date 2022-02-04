@@ -6,7 +6,7 @@ BASIC variables may be inserted into any wAx command, by prefixing the variable 
 
 Values from 0-255 are substituted as **one-byte hex values** ($00 - $FF). Values from 256-65535 are substituted as **two-byte hex values** ($0100 - $FFFF).
 
-Here are some examples of variable substitution, in BASIC programs and direct mode:
+Here are some examples of BASIC variable substitution:
 
 ```wax
 Setting start-of-assembly
