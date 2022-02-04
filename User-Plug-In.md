@@ -23,7 +23,7 @@ wAx has a selection of built-in user plug-ins. A menu may be accessed with the P
 ```wax
 .P
 ```
-You may choose which plug-in to use by cursoring up to the plug-in and pressing RETURN.
+You may choose which plug-in to use by cursoring up to the plug-in and pressing RETURN. Note that the Plug-In Manager requires only the first two characters to locate the plug-in.
 
 The menu will also show the address for the current plug-in, the type of plug-in (NORMAL or LIST), and the current plug-in's usage template.
 
