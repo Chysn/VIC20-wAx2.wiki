@@ -18,7 +18,7 @@ _This is the wiki for wAx2. For the original wAx's wiki, please see https://gith
         * [Multi-Pass Assembly](https://github.com/Chysn/VIC20-wax2/wiki/Multi-Pass-Assembly)
         * [Undocumented Instruction Support](https://github.com/Chysn/VIC20-wax2/wiki/Undocumented-Instruction-Support)
 * [The Command Pointer](https://github.com/Chysn/VIC20-wAx2/wiki/The-Command-Pointer)
-* [BASIC Variable Interpolation](https://github.com/Chysn/VIC20-wAx2/wiki/BASIC-Variable-Interpolation)
+* [BASIC Variable Substitution](https://github.com/Chysn/VIC20-wAx2/wiki/BASIC-Variable-Substitution)
 * [Memory Display](https://github.com/Chysn/VIC20-wax2/wiki/Memory-Display)
 * [Memory Editor](https://github.com/Chysn/VIC20-wax2/wiki/Memory-Editor)
 * [Register Editor](https://github.com/Chysn/VIC20-wax2/wiki/Register-Editor)
