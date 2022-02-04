@@ -37,6 +37,8 @@ Where _addr_ is a 16-bit hexadecimal address.
 
 ## Included Plug-Ins
 
+The wAx2 distribution has the following build-in plug-ins available for your convenience:
+
 * [Relocate](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-Relocate) - Update addresses to move code to a new range
 * [Debug](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-Debug) - Stop code for inspection and continue running
 * [ML to BASIC](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-ML-to-BASIC) - Generate BASIC loaders or unit tests for wAx
