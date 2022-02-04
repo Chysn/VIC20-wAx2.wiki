@@ -6,7 +6,7 @@ To copy a block of memory from one location to another, use the Transfer Tool:
 .T from to target
 ```
 
-Where _from_, _to_, and _target_ are 16-bit hexadecimal addresses. Transfer will copy memory range from the _from_ address to the _target_ address.
+Where _from_, _to_, and _target_ are 16-bit hexadecimal addresses. Transfer will copy the specified memory range from the _from_ address to the _target_ address.
 
 ## Pattern Fill
 
