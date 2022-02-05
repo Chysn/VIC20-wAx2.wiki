@@ -4,6 +4,7 @@ _**Note:** wAx is located in Block 5 ($A000) for the wAxpander cartridge, but ma
 * **CharGet** _Read Character from Input to A_ $A006
 * **CharOut** _Add Character in A to Output_ $A009
 * **DirectMode** _Set Z If Direct Mode_ $A030
+* **Disasm** _Disassemble at Address to Output_ $A036
 * **HexGet** _Read Hex Byte from Input to A_ $A003
 * **HexOut** _Add Hex Byte in A to Output_ $A00C
 * **IncAddr** _Address Value to A, Increment Address_ $A00F
