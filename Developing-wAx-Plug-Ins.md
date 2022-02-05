@@ -116,6 +116,20 @@ The wAx API features a 22-character output buffer that is kept in memory, and fl
 * [PrintBuff](https://github.com/Chysn/VIC20-wAx2/wiki/The-wAx-API#disasm) - Prints the output buffer to the screen
 * [PrintStr](https://github.com/Chysn/VIC20-wAx2/wiki/The-wAx-API#printstr) - Prints a string (in A,Y), bypassing the output buffer
 
+The general pattern for generating lines of output with the wAx API is:
+
+```wax
+.A * JSR ResetOut  ; Start a new output buffer
+.A * LDA #":"      ; To add a character
+.A * JSR CharOut   ; ,,
+.A * LDA #$4F      ; To add a hex byte
+.A * JSR HexOut    ; ,,
+.A * JSR ShowAddr  ; To add the working address
+.A * JSR PrintBuff ; Print the buffer to the screen
+```
+
+## Memory Usage
+ 
 For this section, we'll create a List-type plug-in. This will be a disassembler variant. Rather than showing disassembled code, this plug-in will display hex codes, one line per instruction.
 
 ```wax
@@ -131,8 +145,14 @@ For this section, we'll create a List-type plug-in. This will be a disassembler 
 .A 181F STX $0247   ; Save X as an iterator
 .A 1822 @@ LDA #" " ; Show a space between hex bytes
 .A 1824 JSR $A009   ; CharOut
-.A 1827 JSR $A00C   ; HexOut
-.A 182A DEC $0247   ; Decrement the byte count
-.A 182D BNE @@
-.A 182F JMP $A02D   ; NextList
+.A 1827 JSR $A00F   ; IncAddr (put value in A and increment address)
+.A 182A JSR $A00C   ; HexOut
+.A 182D DEC $0247   ; Decrement the byte count
+.A 1830 BNE @@
+.A 1832 JMP $A02D   ; NextList
+.A 1835 {RETURN}
+.P 1800
+.U [FROM] [TO]
+.U 1813 1834
+```
 
