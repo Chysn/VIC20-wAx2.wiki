@@ -140,7 +140,7 @@ For other memory locations, including the location for the working address and t
 
 ```wax
 .A 1800 JMP @&
-.A 1803 :80
+.A 1803 :80         ; Specifies List-type plug-in
 .A 1804 ".U [FROM] [TO]"
 .A 1812 :00
 .A 1813 @& LDA #":" ; Show colon so the user can edit bytes
