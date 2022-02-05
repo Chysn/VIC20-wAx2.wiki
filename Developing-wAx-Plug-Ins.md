@@ -81,5 +81,27 @@ The wAx API provides subroutines to get two types of parameters: characters and 
 
 However, you may wish to differentiate between addresses and hex bytes in documentation, where it makes sense.
 
-You may get the next character with the **CharGet** routine:
+You may get the next character with the [CharGet](https://github.com/Chysn/VIC20-wAx2/wiki/The-wAx-API#charget) routine. This will advance the input buffer index and return the next non-space character in the Accumulator. This can be used to create variants of your plug-in, based on entered characters.
+
+As mentioned above, wAx starts any tool by looking for four hex bytes to create a 16-bit address. This advances the input buffer index past the first four characters of the input buffer. But what if your plug-in doesn't need an address, or needs to use [CharGet](https://github.com/Chysn/VIC20-wAx2/wiki/The-wAx-API#charget) for the first character? That's where [ResetIn](https://github.com/Chysn/VIC20-wAx2/wiki/The-wAx-API#resetin) comes in handy:
+
+```wax
+.A 1800 JMP @&
+.A 1803 :00
+.A 1804 ".U [C]"
+.A 180A :00
+.A 180B @& JSR ResetIn
+.A 180E JSR CharGet
+.A 1811 CMP #"C"
+.A 1813 BEQ @&
+.A 1815 RTS
+.A 1816 @& INC $900F
+.A 1819 RTS
+.A 181A {RETURN}
+.P 1800
+.U [C]
+.U C
+```
+
+
 
