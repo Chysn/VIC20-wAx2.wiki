@@ -24,4 +24,4 @@ Invocation of wAxfer starts the wAxfer IRQ process and starts listening for data
 
 End Terminal mode with STOP/RESTORE.
 
-End other modes by pressing STOP.
+End other modes by pressing STOP, or by terminating the transfer at the PC.
