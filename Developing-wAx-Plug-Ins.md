@@ -103,4 +103,33 @@ As mentioned above, wAx starts any tool by looking for four hex bytes to create 
 .U C
 ```
 
+## Generating Output
+
+The wAx API features a 22-character output buffer that is kept in memory, and flushed to the screen all at once. This can be used for providing feedback during the instruction, or for displaying list items. The output routines are:
+
+* [ResetOut](https://github.com/Chysn/VIC20-wAx2/wiki/The-wAx-API#resetout) - Starts a new line of output
+* [HexOut](https://github.com/Chysn/VIC20-wAx2/wiki/The-wAx-API#hexout) - Adds two hex digits (in A), representing one byte, to the output buffer
+* [CharOut](https://github.com/Chysn/VIC20-wAx2/wiki/The-wAx-API#charout) - Adds one character (in A) to the output buffer
+* [ShowAddr](https://github.com/Chysn/VIC20-wAx2/wiki/The-wAx-API#showaddr) - Adds the working address to the output buffer
+* [ShowCP](https://github.com/Chysn/VIC20-wAx2/wiki/The-wAx-API#showcp) - Adds the Command Pointer to the output buffer
+* [Disasm](https://github.com/Chysn/VIC20-wAx2/wiki/The-wAx-API#disasm) - Adds disassembly at the working address to the output buffer
+* [PrintBuff](https://github.com/Chysn/VIC20-wAx2/wiki/The-wAx-API#disasm) - Prints the output buffer to the screen
+* [PrintStr](https://github.com/Chysn/VIC20-wAx2/wiki/The-wAx-API#printstr) - Prints a string (in A,Y), bypassing the output buffer
+
+For this section, we'll create a List-type plug-in. This will be a disassembler variant. Rather than showing disassembled code, this plug-in will display hex codes, one line per instruction.
+
+```wax
+.A 1800 JMP @&
+.A 1803 :80
+.A 1804 ".U ADDR"
+.A 1811 :00
+.A 1812 @& LDA #":" ; Show colon so the user can edit bytes
+.A 1814 JSR $A009   ;   CharOut 
+.A 1817 JSR $A033   ; SizeOf
+.A 181A STX $0247   ; Plug-in workspace is from $0247 to $024E
+.A 181D LDA #" "    ; Show a space between hex bytes
+.A 181F JSR $A009   ; CharOut
+.A 1822 JSR $A00F   ; IncAddr (puts value in A)
+.A 1825 JSR $A00C   ; HexOut
+.A 1828 JMP $A02D   ; NextList
 
