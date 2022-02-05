@@ -134,6 +134,10 @@ Note that this pattern is somewhat different with List-type plug-ins. wAx's list
  
 For this section, we'll create a List-type plug-in. This will be a disassembler variant. Rather than showing disassembled code, this plug-in will display hex codes, one line per instruction.
 
+When you build your own plug-ins, the VIC-20 is yours and you may use memory however you like. However, wAx earmarks 8 bytes, from $0247 to $024E, for plug-in workspace.
+
+For other memory locations, including the location for the working address and the Command Pointer, see [wAx Memory Usage](https://github.com/Chysn/VIC20-wAx2/wiki/wAx-Memory-Usage).
+
 ```wax
 .A 1800 JMP @&
 .A 1803 :80
@@ -153,8 +157,9 @@ For this section, we'll create a List-type plug-in. This will be a disassembler 
 .A 1830 BNE @@
 .A 1832 JMP $A02D   ; NextList
 .A 1835 {RETURN}
-.P 1800
-.U [FROM] [TO]
+.P 1800             ; Installation
+.U [FROM] [TO]      ; Post-installation template reminder
 .U 1813 1834
 ```
 
+Note that List-type plug-ins don't (usually) have variation in their usage templates. So you'll probably always use ".U [FROM] [TO]" as a convention. This above plug-in will automatically behave like other List-type tools. That is, it will respond to STOP and SHIFT in the same ways, use and set the Command Pointer in the same ways.
