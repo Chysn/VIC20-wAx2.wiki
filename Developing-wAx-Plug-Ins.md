@@ -90,8 +90,8 @@ As mentioned above, wAx starts any tool by looking for four hex bytes to create 
 .A 1803 :00
 .A 1804 ".U [C]"
 .A 180A :00
-.A 180B @& JSR ResetIn
-.A 180E JSR CharGet
+.A 180B @& JSR $A01B ; ResetIn
+.A 180E JSR $A006    ; CharGet
 .A 1811 CMP #"C"
 .A 1813 BEQ @&
 .A 1815 RTS
@@ -102,6 +102,5 @@ As mentioned above, wAx starts any tool by looking for four hex bytes to create 
 .U [C]
 .U C
 ```
-
 
 
