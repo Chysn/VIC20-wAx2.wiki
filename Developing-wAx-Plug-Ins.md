@@ -121,15 +121,18 @@ For this section, we'll create a List-type plug-in. This will be a disassembler 
 ```wax
 .A 1800 JMP @&
 .A 1803 :80
-.A 1804 ".U ADDR"
-.A 1811 :00
-.A 1812 @& LDA #":" ; Show colon so the user can edit bytes
-.A 1814 JSR $A009   ;   CharOut 
-.A 1817 JSR $A033   ; SizeOf
-.A 181A STX $0247   ; Plug-in workspace is from $0247 to $024E
-.A 181D LDA #" "    ; Show a space between hex bytes
-.A 181F JSR $A009   ; CharOut
-.A 1822 JSR $A00F   ; IncAddr (puts value in A)
-.A 1825 JSR $A00C   ; HexOut
-.A 1828 JMP $A02D   ; NextList
+.A 1804 ".U [FROM] [TO]"
+.A 1812 :00
+.A 1813 @& LDA #":" ; Show colon so the user can edit bytes
+.A 1815 JSR $A009   ;   CharOut 
+.A 1818 LDY #0      ; $A6 is the working address. Get the current
+.A 181A LDA ($A6),Y ;   instruction in A
+.A 181C JSR $A033   ; SizeOf
+.A 181F STX $0247   ; Save X as an iterator
+.A 1822 @@ LDA #" " ; Show a space between hex bytes
+.A 1824 JSR $A009   ; CharOut
+.A 1827 JSR $A00C   ; HexOut
+.A 182A DEC $0247   ; Decrement the byte count
+.A 182D BNE @@
+.A 182F JMP $A02D   ; NextList
 
