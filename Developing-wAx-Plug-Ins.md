@@ -128,6 +128,8 @@ The general pattern for generating lines of output with the wAx API is:
 .A * JSR PrintBuff ; Print the buffer to the screen
 ```
 
+Note that this pattern is somewhat different with List-type plug-ins. wAx's list mechanism handles the ResetOut and PrintBuff for you, and they would be omitted for List-type plug-ins.
+
 ## Memory Usage
  
 For this section, we'll create a List-type plug-in. This will be a disassembler variant. Rather than showing disassembled code, this plug-in will display hex codes, one line per instruction.
