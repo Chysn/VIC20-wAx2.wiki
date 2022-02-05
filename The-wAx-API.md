@@ -47,6 +47,16 @@ Description: Sets the Zero flag if the plug-in is currently running in direct mo
    BNE @B ; RUNNING BASIC
 ```
 
+## Disasm
+
+_Add disassembly at working address to the output buffer_
+
+Call Address: $A036
+
+Affected Registers: Accumulator, X, Y
+
+Description: Gets the 6502 instruction at the working address, disassembles it to the output buffer, and advances the working address by the number of bytes for the instruction.
+
 ## HexGet
 
 _Get hexadecimal byte from input_
