@@ -147,13 +147,13 @@ For other memory locations, including the location for the working address and t
 .A 1815 JSR $A009   ;   CharOut 
 .A 1818 LDY #0      ; $A6 is the working address. Get the current
 .A 181A LDA ($A6),Y ;   instruction in A
-.A 181C JSR $A033   ; SizeOf
-.A 181F STX $0247   ; Save X as an iterator
+.A 181C JSR $A033   ; SizeOf instruction A into X
+.A 181F STX $0247   ; Save instruction size as an iterator
 .A 1822 @@ LDA #" " ; Show a space between hex bytes
 .A 1824 JSR $A009   ; CharOut
 .A 1827 JSR $A00F   ; IncAddr (put value in A and increment address)
 .A 182A JSR $A00C   ; HexOut
-.A 182D DEC $0247   ; Decrement the byte count
+.A 182D DEC $0247   ; Decrement the iterator
 .A 1830 BNE @@
 .A 1832 JMP $A02D   ; NextList
 .A 1835 {RETURN}
