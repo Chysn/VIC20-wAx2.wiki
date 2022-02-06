@@ -20,7 +20,7 @@ To edit memory locations as a string, use
 .A addr "string"
 ```
 
-W=where _addr_ is a valid 16-bit hexadecimal address, and _string_ is a PETSCII string up to sixteen characters in length, between double quotes.
+where _addr_ is a valid 16-bit hexadecimal address, and _string_ is a PETSCII string up to sixteen characters in length, between double quotes.
 
 wAx will update the memory at the specified address. If the string was updated in direct mode, wAx will provide a prompt for the next address after the end of the string. You may enter additional values, or press RETURN. At each prompt, you may choose any type of editor.
 
@@ -29,7 +29,7 @@ wAx will update the memory at the specified address. If the string was updated i
 If you want to use quotation marks within text, you may do so. A quotation mark ends a string only when nothing follows the quotation mark. So, you may do something like this:
 
 ```wax
-. A 1800 "I SAID, "HEY!""
+.A 1800 "I SAID, "HEY!""
 ```
 
 The closing quotation mark is, in fact, optional. However, you may wish to use a closing quotation mark for aesthetic reasons, or if your text ends in a quotation mark (as above), or to preserve trailing spaces:
