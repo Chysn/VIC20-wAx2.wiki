@@ -9,7 +9,7 @@ wAx contains software to configure start-up memory. This software, called MEM CO
 
 ```wax
 SYS 40960
-.U 0K  ; TO RESTART THE VIC-20 AS UNEXANDED
+.U 0K  ; TO RESTART THE VIC-20 AS UNEXPANDED
 .U 3K  ; TO RESTART THE VIC-20 WITH 3K EXPANSION
 .U MAX ; TO RESTART THE VIC-20 WITH MAXIMUM EXPANSION (24K)
 ```
