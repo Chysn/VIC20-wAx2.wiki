@@ -98,7 +98,7 @@ NEW
 50 .A *    JMP 'S
 60 .D 'S *
 RUN
-```wax
+```
 
 This program demonstrates some more advanced assembly features:
 
