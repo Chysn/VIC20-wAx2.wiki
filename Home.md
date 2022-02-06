@@ -42,7 +42,7 @@ _This is the wiki for wAx2. For the original wAx's wiki, please see https://gith
 
 * [Appendix A: wAx Error Messages](https://github.com/Chysn/VIC20-wax2/wiki/wAx-Error-Messages)
 * [Appendix B: wAx Memory Usage](https://github.com/Chysn/VIC20-wax2/wiki/wAx-Memory-Usage)
-* [Appendix C: Supported "Illegal" Instructions](https://github.com/Chysn/VIC20-wAx2/wiki/Supported-%22Illegal%22-Instructions)
+* [Appendix C: Supported "Illegal" Instructions](https://github.com/Chysn/VIC20-wAx2/wiki/Supported-Illegal-Instructions)
 * [Appendix D: API Routine Reference](https://github.com/Chysn/VIC20-wAx2/wiki/API-Routine-Reference)
 * [Appendix E: Quick Reference](https://github.com/Chysn/VIC20-wax2/wiki/Quick-Reference)
 
