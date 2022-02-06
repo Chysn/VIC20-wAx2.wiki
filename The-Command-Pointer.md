@@ -13,7 +13,11 @@ you can write this:
 30 .A *    BRK
 ```
 
-This allows you to easily relocate the code by changing its address on the first line.
+You may view the address of the Command Pointer with the Symbol tool with no address:
+
+```wax
+.@
+```
 
 You may set the address of the Command Pointer by using the * tool:
 
