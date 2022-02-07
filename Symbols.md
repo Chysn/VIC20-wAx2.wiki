@@ -34,8 +34,8 @@ For instructions that require one-byte operands (immediate, zeropage, and X/Y in
 
 ```wax
 10 .@- ; CLEAR SYMBOL TABLE
-15 .@ @C 900F ; SCREEN COLOR
-20 .@ @V 0314 ; IRQ VECTOR
+15 .@C 900F ; SCREEN COLOR
+20 .@V 0314 ; IRQ VECTOR
 100 .* 6000
 105 .A *     SEI
 110 .A *     LDA #<@I  ; LOW BYTE OF IRQ HANDLER ADDRESS
