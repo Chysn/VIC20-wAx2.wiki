@@ -68,10 +68,10 @@ You may enter quoted text of up to 16 characters:
 
 ### Hex Bytes
 
-You may enter up to four bytes (in direct mode) or up to eight bytes (in a BASIC program) using a colon:
+You may enter up to eight bytes using a colon:
 
 ```wax
-.A 1800 :1A 2B 3C 4D
+.A 1800 :1A 2B 3C 4D 5E 6F 70 81
 ```
 
 ### Binary Bytes
