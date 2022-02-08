@@ -17,10 +17,20 @@ When the program encounters a BRK during execution, if the BRK trapping system i
 To clear the breakpoint, use
 
 ```wax
+.B-
+```
+
+Entering **.B-** clears the breakpoint (and restores the original breakpoint byte), but enables BRK trapping.
+
+## Viewing the Breakpoint
+
+To view the current breakpoint address and code, use
+
+```wax
 .B
 ```
 
-Entering **.B** on a line by itself clears the breakpoint (and restores the original breakpoint byte), but enables BRK trapping.
+If no breakpoint is set, this will do nothing.
 
 ## Disabling Breakpoint Trapping
 
