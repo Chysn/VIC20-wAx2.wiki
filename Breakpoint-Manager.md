@@ -30,7 +30,7 @@ To view the current breakpoint address and code, use
 .B
 ```
 
-If no breakpoint is set, this will do nothing.
+If a breakpoint is currently enabled, the Breakpoint Manager will show the address and code at the breakpoint. If no breakpoint is enabled, nothing will happen.
 
 ## Disabling Breakpoint Trapping
 
