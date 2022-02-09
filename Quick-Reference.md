@@ -47,7 +47,8 @@
 
 ```wax
 .B addr        ; Set breakpoint, enable wAx BRK trapping
-.B             ; Clear breakpoint, enable wAx BRK trapping
+.B-            ; Clear breakpoint, enable wAx BRK trapping
+.B             ; Show breakpoint
 STOP/RESTORE   ; Disable wAx BRK trapping
 ```
 
@@ -71,7 +72,7 @@ STOP/RESTORE   ; Disable wAx BRK trapping
 
 ## Compare
 ```
-.T [from-1] [to-1] [from-2]
+.C from-r1 to-r1 from-r2
 ```
 
 ## Search
