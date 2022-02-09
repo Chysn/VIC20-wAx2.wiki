@@ -16,18 +16,17 @@ When the forward reference table is exceeded in the course of a BASIC program, w
 Such a BASIC program would look like this:
 
 ```wax
-100 .@- ; CLEAR SYMBOL TABLE
-105 UR% = 0
-110 .* 1800
-115 FOR I = 1 TO 25
-120 .A * LDA @F
-125 NEXT I
-135 .A @F BRK
-130 IF UR% THEN 105
-135 PRINT "DONE!"
+10 .@- ; CLEAR SYMBOL TABLE
+20 .* 1800
+30 FOR I = 1 TO 25
+40 .A * LDA @F
+50 NEXT I
+60 .A @F BRK
+70 IF UR% THEN 20
+80 PRINT "DONE!"
 ```
 
-After 12 iterations of the FOR/NEXT loop, the forward reference table is exceeded, and there's no place to store the 13th-25th references. So wAx increments the BASIC variable UR% (unresolved reference count). Line 130 checks for unresolved references and, if there are any, goes back for a second pass. On the second pass, the value of the symbol @F is now known, and the assembly may finish.
+After 12 iterations of the FOR/NEXT loop, the forward reference table is exceeded, and there's no place to store the 13th-25th references. So wAx increments the BASIC variable UR% (unresolved reference count). Line 70 checks for unresolved references and, if there are any, goes back for a second pass. On the second pass, the value of the symbol @F is now known, and the assembly may finish.
 
 You won't need to do this check for every program. If you're concerned about the number of forward references, you can check the symbol table after assembly. If the last line of the symbol table has a ? value, like this
 
