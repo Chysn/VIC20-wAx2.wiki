@@ -47,5 +47,5 @@ The wAx2 distribution has the following build-in plug-ins available for your con
 * [Debug](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-Debug) - Stop code for inspection and continue running
 * [ML to BASIC](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-ML-to-BASIC) - Generate BASIC loaders or unit tests for wAx
 * [Character Helper](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-Character-Helper) - Design custom characters and store them in memory
-* [wAxScore Music](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-wAxScore) - Generate music data in wAxScore format
+* [BASIC Aid](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:BASICAid) - Renumber and link BASIC stages
 * [wAxfer](https://github.com/Chysn/VIC20-wAx2/wiki/Plug-In:-wAxfer) - High-speed Bluetooth transfer from PC to VIC-20
