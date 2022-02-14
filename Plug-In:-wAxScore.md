@@ -1,4 +1,4 @@
-Note: The wAxScore plug-in is not included with the wAxpander cartridge distribution. It is available separately at (URL to be posted when available)
+**Note:** The wAxScore plug-in is not included with the wAxpander cartridge distribution. It is available separately at (URL to be posted when available)
 
 wAxScore eases the entry of wAxScore-format music data into memory.
 
