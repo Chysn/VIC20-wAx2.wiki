@@ -21,7 +21,7 @@ Such a BASIC program would look like this:
 30 FOR I = 1 TO 25
 40 .A * LDA @F
 50 NEXT I
-60 .A @F BRK
+60 .A * @F BRK
 70 IF UR% THEN 20
 80 PRINT "DONE!"
 ```
