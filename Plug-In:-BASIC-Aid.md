@@ -1,4 +1,4 @@
-The BASIC Aid plug-in provides two utilities to renumber and link (put together) BASIC programs.
+The BASIC Aid plug-in provides three utilities to renumber and link (put together) BASIC programs, and to un-NEW (a.k.a. "OLD") a BASIC program in the current stage.
 
 ```wax
 Installation
@@ -6,7 +6,8 @@ Installation
 
 Usage
  .U R [line [increment]]
- .U L stage-page [stage-page]x7
+.U L start-page [s] [s] [s] [s] [s] [s] [s]
+.U O
 ```
 
 ## Renumber Utility
