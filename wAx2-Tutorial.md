@@ -92,18 +92,18 @@ The program doesn't do much. It just changes the screen color until you press ST
 ```wax
 NEW
 10 S = 6400
-20 .A 'S   INC $900F
+20 .A 'S’  INC $900F
 30 .A * @L LDA $A2
 40 .A *    BNE @L
 50 .A *    JMP 'S
-60 .D 'S *
+60 .D 'S’ *
 RUN
 ```
 
 This program demonstrates some more advanced assembly features:
 
 * On line 10, you're setting the BASIC variable S, which is to be the start address of the machine language code
-* On line 20, 'S tells wAx to insert the value of S as the assembly address after the A command
+* On line 20, 'S’ tells wAx to insert the value of S as the assembly address after the A command
 * On line 30, the * is the "Command Pointer." It is replaced by the _next_ address after the last tool that has been executed. So it sort of behaves like the automated prompt in this construction. But * can be used in any wAx command (see line 60), so it's very useful
 * Also on line 30, @L defines a symbol, whose name is @L and whose value is the current address
 * On line 40, the @L symbol now appears as an operand, creating a simple loop to the code on line 30
