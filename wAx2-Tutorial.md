@@ -95,7 +95,7 @@ NEW
 20 .A 'S’  INC $900F
 30 .A * @L LDA $A2
 40 .A *    BNE @L
-50 .A *    JMP 'S
+50 .A *    JMP 'S’
 60 .D 'S’ *
 RUN
 ```
