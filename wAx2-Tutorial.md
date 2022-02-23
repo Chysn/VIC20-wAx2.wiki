@@ -136,7 +136,7 @@ READY.
 
 Some new syntax to note:
 
-* In line 10, we're using * as a command to set the Command Pointer, to set the beginning of the code. Can you use **.* 'S**? Absolutely!
+* In line 10, we're using * as a command to set the Command Pointer, to set the beginning of the code. Can you use **.* 'S’**? Absolutely!
 * In line 20, we're using a character operand for LDA#. There are several ways to specify immediate operands in wAx
 
 ## Other Memory Editors
