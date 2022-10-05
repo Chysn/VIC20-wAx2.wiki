@@ -6,7 +6,7 @@ To view disassembly with 6502 "illegal" instructions, use the Extended Disassemb
 
 where _from_ and _to_ are 16-bit hexadecimal addresses. Other than the display of undocumented instructions, the Extended Disassember Tool behaves exactly like the [Disassembler Tool](https://github.com/Chysn/VIC20-wax2/wiki/6502-Disassembler).
 
-See Appendix C: [Supported "Illegal" Instructions](https://github.com/Chysn/VIC20-wAx2/wiki/Supported-%22Illegal%22-Instructions)
+See Appendix C: [Supported "Illegal" Instructions](https://github.com/Chysn/VIC20-wAx2/wiki/Supported-Illegal-Instructions)
 
 These instructions may be entered into the assembler alongside the official 6502 instructions, with no special syntax:
 
