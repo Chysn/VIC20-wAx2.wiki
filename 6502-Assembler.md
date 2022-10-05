@@ -63,7 +63,8 @@ In addition to 6502 code, you may also enter program data with the Assemble tool
 You may enter quoted text of up to 16 characters:
 
 ```wax
-.A 1800 "YOUR TEXT HERE"
+.A 1800 "YOUR TEXT HERE" ; PETSCII
+.A 1900 /"MORE TEXT!"    ; Commodore screen codes
 ```
 
 ### Hex Bytes
