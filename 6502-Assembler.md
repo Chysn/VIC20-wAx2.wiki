@@ -56,7 +56,7 @@ wAx allows you to apply simple arithmetic to address operands by placing + or - 
 
 For additional details, see [Memory Editor](https://github.com/Chysn/VIC20-wAx2/wiki/Memory-Editor).
 
-In addition to 6502 code, you may also enter program data with the A tool. The following formats are supported:
+In addition to 6502 code, you may also enter program data with the Assemble tool. The following formats are supported:
 
 ### Text
 
