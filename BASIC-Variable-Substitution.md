@@ -1,6 +1,6 @@
 BASIC variables may be inserted into any wAx command by enclosing the variable name with single quote marks (') in the command.
 
-You may use valid variable names (one- or two-characters), either for floating-point numeric (like 'V' or 'VR') or string (like 'T$' or 'TX$') variables. Variable substitution does not support integer (like 'I$' or 'IX%') variables.
+You may use valid variable names (one- or two-characters), either for floating-point numeric (like 'V' or 'VR') or string (like 'T$' or 'TX$') variables. Variable substitution does not support integer (like 'I%' or 'IX%') variables.
 
 Numeric values from 0-255 are substituted as **one-byte hex values** ($00 - $FF). Values from 256-65535 are substituted as **two-byte hex values** ($0100 - $FFFF).
 
