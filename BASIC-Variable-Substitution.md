@@ -1,4 +1,4 @@
-BASIC variables may be inserted into any wAx command, by enclosing the variable name with single quote marks (') in the command.
+BASIC variables may be inserted into any wAx command by enclosing the variable name with single quote marks (') in the command.
 
 You may use valid variable names (one- or two-characters), either for floating-point numeric (like 'V' or 'VR') or string (like 'T$' or 'TX$') variables. Variable substitution does not support integer (like 'I$' or 'IX%') variables.
 
