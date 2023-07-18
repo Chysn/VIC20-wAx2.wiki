@@ -19,7 +19,7 @@ On a line by itself, @ shows the symbol table. It will show you the following in
 There are two ways to set the value of a symbol:
 
 ```wax
-.A addr name
+.A addr @name
 .@name addr
 .@name byte
 ```
