@@ -6,7 +6,7 @@ To see a hex display listing, use the Hex Tool:
 .M [from] [to]
 ```
 
-where _from_ and _to_ are valid 16-bit hexadecimal addressed. If no address is provided, the hex display will continue at the Command Pointer address.
+where _from_ and _to_ are valid 16-bit hexadecimal addresses. If no address is provided, the hex display will continue at the Command Pointer address.
 
 wAx will display memory in hexadecimal bytes, four per line, including a display of the PETSCII characters for a selected range of values. If no _to_ is provided, 16 lines of four bytes will be displayed. You can display more by pressing RETURN.
 
