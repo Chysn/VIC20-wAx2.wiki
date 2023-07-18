@@ -45,4 +45,4 @@ wAx stores the symbol table between $02a2 and $02ff. Each symbol takes three byt
 
 ## Symbol Behavior
 
-The user-defined symbols stay defined until the symbol table is clear. The forward reference symbol is cleared by using @& as an operand. The unresolved forward reference records are de-allocated when the the reference is resolved.
+The user-defined symbols stay defined until the symbol table is cleared with @-. The forward reference symbol is cleared by using @& as an operand. The unresolved forward reference records are de-allocated when the the reference is resolved.
