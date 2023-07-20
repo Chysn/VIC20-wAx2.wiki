@@ -28,7 +28,7 @@ If line is not provided, the renumbering will start at line 100. If increment is
  3 .A *    INY 
 4 .A *    CPY #"Z"+1 
 5 .A *    BNE @@
- 6 .A *    RTS .
+ 6 .A *    RTS 
 P "BA"
  .U R 0A 0A 
 .A *    JSR $FFD2 
