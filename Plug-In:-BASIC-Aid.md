@@ -77,4 +77,6 @@ If you run out of memory in the current stage during the linking process, the Li
 * The Link utility will display the next memory location in the source stage that would have been copied, had memory not run out.
 * An ?OUT OF MEMORY error will be displayed.
 
-** Note:** It's okay to link into an empty stage, to build one program out of other ones.  Note: If you specify a stage without a BASIC program in it, Link will try its best, but you'll probably get junk. Save your nontrivial work! 
+** Note:** It's okay to link into an empty stage, to build one program out of other ones.
+
+**  Note:** If you specify a stage without a BASIC program in it, Link will try its best, but you'll probably get junk. Save your nontrivial work! 
