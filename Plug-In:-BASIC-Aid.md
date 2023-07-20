@@ -31,7 +31,7 @@ If line is not provided, the renumbering will start at line 100. If increment is
  6 .A *    RTS 
 P "BA"
  .U R 0A 0A 
-.A *    JSR $FFD2 
+25 .A *    JSR $FFD2 
 RUN
  SYS 6144
 ```
