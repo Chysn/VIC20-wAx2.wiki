@@ -1,4 +1,4 @@
-The Stage Tool let you allocate memory to one or more BASIC "stages," or memory ranges. This is useful in development in cases where you have a main program under development, and one or more BASIC utility programs to support development.
+The Stage Tool lets you allocate memory to one or more BASIC "stages," or memory ranges. This is useful in development in cases where you have a main program under development, and one or more BASIC utility programs to support development.
 
 To change to another BASIC stage, use the Stage Tool:
 
