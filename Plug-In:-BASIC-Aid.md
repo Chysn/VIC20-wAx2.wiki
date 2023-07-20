@@ -24,7 +24,7 @@ If line is not provided, the renumbering will start at line 100. If increment is
 
 ```wax
 1 .A 1800 LDY #"A"
- 2 .A * @@ TAY
+ 2 .A * @@ TYA
  3 .A *    INY 
 4 .A *    CPY #"Z"+1 
 5 .A *    BNE @@
