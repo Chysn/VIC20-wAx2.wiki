@@ -19,5 +19,5 @@ SYS 40960
 ## Notes
 
 * MEM CONFIG restarts the VIC-20 _and_ wAx
-* Screen and color locations will be appropriate for the configuration selected (e.g., default for 0K and 3K, and moved for 24K)
+* Screen and color locations will be appropriate for the configuration selected (e.g., default for 0K and 3K, and moved for 8K and up)
 * Regardless of the BASIC expansion configured, the remaining RAM will be available to you
