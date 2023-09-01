@@ -47,5 +47,5 @@ The file listing will be formatted with .L, in such a way that you may cursor up
 When wAx is started, it defaults to device #8. You can change the device number by either initiating a BASIC LOAD command followed by pressing STOP, or by setting the device in memory directly:
 
 ```wax
-.A 00BA:01
+.A 00BA:01 ; Set device to datasette
 ```
