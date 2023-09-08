@@ -14,7 +14,7 @@ wAx uses this space during the course of most operations. You can use this space
 
 ## Temporary Buffer Workspace: $0230-$0255
 
-wAx uses this space when a wAx command is issued. Otherwise, this space is used by BASIC as the input buffer. Since wAx commands are always one line or less, wAx can divide this buffer space up for temporary use for its own input buffer, output buffer, and safekeeping of the zeropage workspace ($00a3-$00b2). Once wAx is done with its operation, this area is available for BASIC's normal use.
+wAx uses this space when a wAx command is issued. Otherwise, this space is used by BASIC as the input buffer. Since wAx commands are always one line or less, wAx can divide this buffer space up for temporary use for its own input and output buffer. Once wAx is done with its operation, this area is available for BASIC's normal use.
 
 ## Breakpoint Storage: $0256-$0258 (optional)
 
