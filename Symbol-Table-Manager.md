@@ -19,11 +19,13 @@ On a line by itself, @ shows the symbol table. It will show you the following in
 There are two ways to set the value of a symbol:
 
 ```wax
-.A addr @name
-.@name addr
-.@name byte
+.A addr @name  ; Code form
+.@name addr    ; Constant form (16-bit)
+.@name byte    ; Constant form (8-bit)
 ```
 where _addr_ is a valid 16-bit hexadecimal value, and _name_ is a valid symbol name (0 ~ 9, A ~ Z, @, and &). _byte_ is a valid 8-bit hexadecimal value, which will be converted to a 16-bit value.
+
+The difference between the Code form and Constant form is that defining a value with the Constant form does not resolve forward references, and it does not change the Command Pointer.
 
 ## Clearing the Symbol Table
 
