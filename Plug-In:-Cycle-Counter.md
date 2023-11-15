@@ -14,6 +14,8 @@ Cycle Counter will count the number of cycles in the routine at the speciOied ad
 When executed in direct mode, Cycle Counter will print the number of cycles on the screen as a decimal number.
 When the plug-in is invoked in a program, the number of cycles is stored in the numeric UU variable, instead of being printed to the screen.
 
+## Example
+
 ```wax
 .A 1800 LDY #100
 .A 1802 @@ DEY
