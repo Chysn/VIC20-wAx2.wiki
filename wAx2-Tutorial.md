@@ -155,7 +155,7 @@ In addition to assembly, wAx has several additional ways to edit memory. Text ca
 
 Also, note that we're using another symbol, this time @T. Here are some interesting things about this symbol usage:
 
-* A symbol always holds a 16-bit address, but you can specify the low or high byte of the value by prefixing the symbol name with < or >
+* A symbol always holds a 16-bit value, but you can specify the low or high byte of the value by prefixing the symbol name with < or >
 * Notice that the symbol @T is used in operands before it is defined as the address 1808. This is called a "forward reference." When a symbol is used before it's defined, wAx keeps track of where it's used, and then fills those spots in upon the symbol's definition.
 
 wAx also has a binary editor, with one binary byte per line. You can use the Binary Tool, whose command is %, to view binary on one byte per line, with 1s highlighted:
